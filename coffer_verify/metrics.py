@@ -17,7 +17,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-from .chain import DEC, PROGRAM_ID, rpc
+from .chain import DEC, POOL_LEN_V61, PROGRAM_ID, V6_PROGRAM, decode_pool, rpc
 
 ROOT = Path(__file__).resolve().parent.parent
 PRICE_API = "https://lite-api.jup.ag/price/v3?ids="
@@ -44,12 +44,16 @@ def decimals(mints):
 
 
 def tvl() -> None:
-    res = rpc("getProgramAccounts", [PROGRAM_ID, {"encoding": "base64", "withContext": True,
-                                                  "filters": [{"dataSize": 1683}]}])
-    slot = res["context"]["slot"]
+    # pools in the v5/v6 layout (1683 bytes) and, since 26 Nov 2026, in the v6.1 layout (2304 bytes)
+    accounts, slot = [], 0
+    for size in (1683, POOL_LEN_V61):
+        res = rpc("getProgramAccounts", [PROGRAM_ID, {"encoding": "base64", "withContext": True,
+                                                      "filters": [{"dataSize": size}]}])
+        slot = max(slot, res["context"]["slot"])
+        accounts += res["value"]
     pools = {}
-    for a in res["value"]:
-        acc, _ = DEC.struct("CubicPool", base64.b64decode(a["account"]["data"][0]), 8)
+    for a in accounts:
+        acc = decode_pool(base64.b64decode(a["account"]["data"][0]))
         pools[a["pubkey"]] = [{"mint": t["config"]["mint"], "actual": t["dynamics"]["actual_balance"],
                                "fees": t["dynamics"]["protocol_fees_owed"]} for t in acc["tokens"][:acc["token_count"]]]
     mints = [t["mint"] for p in pools.values() for t in p]
@@ -83,7 +87,9 @@ def compute_tvl(ev) -> dict:
            "pools": dict(sorted(per_pool.items(), key=lambda x: -x[1])), "unpriced_tokens_raw_amounts": unpriced}
     r = ROOT / "results" / "metrics"
     r.mkdir(parents=True, exist_ok=True)
-    (r / "tvl.json").write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+    out["program"] = PROGRAM_ID
+    name = "tvl.json" if PROGRAM_ID != V6_PROGRAM else "tvl-v6.json"  # v6 (RWA index) program: own file
+    (r / name).write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     return out
 
 
@@ -95,7 +101,16 @@ def volume(start: int, end: int) -> dict:
     in the cached ledger transactions of the window (python -m coffer_verify.window)."""
     from .chain import decode_events
 
-    plan = json.loads((ROOT / ".cache" / f"window-{start}-{end}.json").read_text())
+    tag = "" if PROGRAM_ID != V6_PROGRAM else "-v6"
+    plan = json.loads((ROOT / ".cache" / f"window-{start}-{end}{tag}.json").read_text())
+    mints_of: dict = {}  # v6.1 SwapV2 names tokens by index: the pool's mints, from its account snapshot
+
+    def pool_mints(pool):
+        if pool not in mints_of:
+            snap = json.loads((ROOT / "evidence" / pool / "account.json").read_text())
+            acc = decode_pool(base64.b64decode(snap["data"]))
+            mints_of[pool] = [t["config"]["mint"] for t in acc["tokens"][:acc["token_count"]]]
+        return mints_of[pool]
     swaps, missing, seen = [], 0, set()
     for pool, sig in plan:
         if sig in seen:
@@ -110,11 +125,16 @@ def volume(start: int, end: int) -> dict:
             if name == "Swap" and start <= e["timestamp"] < end:
                 swaps.append({"pool": e["pool"], "in": e["token_in"], "out": e["token_out"], "amount_in": e["amount_in"],
                               "amount_out": e["amount_out"], "fee": e["fee_amount"], "ts": e["timestamp"]})
+            elif name == "SwapV2" and start <= e["timestamp"] < end:
+                m = pool_mints(e["pool"])
+                swaps.append({"pool": e["pool"], "in": m[e["token_in_index"]], "out": m[e["token_out_index"]],
+                              "amount_in": e["amount_in"], "amount_out": e["amount_out"], "fee": e["fee_amount"],
+                              "ts": e["timestamp"], "v61": True})
     mints = {m for s in swaps for m in (s["in"], s["out"])}
     dec, px = decimals(mints), prices(mints)
     ev_dir = ROOT / "evidence" / "metrics"
     ev_dir.mkdir(parents=True, exist_ok=True)
-    (ev_dir / f"volume-{start}-{end}-prices.json").write_text(json.dumps(
+    (ev_dir / f"volume-{start}-{end}{tag}-prices.json").write_text(json.dumps(
         {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "decimals": dec, "prices_raw": px},
         indent=1, sort_keys=True) + "\n")
     usd = lambda m, a: a / 10 ** dec[m] * px[m]["usdPrice"] if dec.get(m) is not None and (px.get(m) or {}).get("usdPrice") is not None else None
@@ -140,7 +160,9 @@ def volume(start: int, end: int) -> dict:
            "pools": {k: round(v, 2) for k, v in sorted(per_pool.items(), key=lambda x: -x[1])}}
     r = ROOT / "results" / "metrics"
     r.mkdir(parents=True, exist_ok=True)
-    (r / f"volume-{start}-{end}.json").write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+    out["program"] = PROGRAM_ID
+    out["swaps_v61"] = sum(1 for x in swaps if x.get("v61"))
+    (r / f"volume-{start}-{end}{tag}.json").write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     return out
 
 

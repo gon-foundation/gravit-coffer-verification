@@ -24,6 +24,16 @@ PROGRAM_ID = IDL["address"]   # COFFER_PROGRAM selects v5 (default) or v6; run.p
 DEC = Dec(IDL)
 EVENTS = {bytes(e["discriminator"]): e["name"] for e in IDL["events"]}
 INSTRUCTIONS = {bytes(i["discriminator"]): i for i in IDL["instructions"]}
+# v6.1 (in-place upgrade of the v5 program, 26 Nov 2026, MigratePoolLayoutV61): IDL coffer_pool from
+# @coffer_so/sdk 2.0.0 (MIT). Only discriminators the pinned IDL does not know are taken from it, so every
+# item that decoded before still decodes exactly as before.
+IDL61_PATH = Path(__file__).resolve().parent / "idl" / "coffer_pool-v6.1-sdk2.0.0.json"
+IDL61 = json.loads(IDL61_PATH.read_text())
+DEC61 = Dec(IDL61)
+EVENTS61 = {bytes(e["discriminator"]): e["name"] for e in IDL61["events"]
+            if bytes(e["discriminator"]) not in EVENTS} if IDL61["address"] == PROGRAM_ID else {}
+INSTRUCTIONS61 = {bytes(i["discriminator"]): i for i in IDL61["instructions"]
+                  if bytes(i["discriminator"]) not in INSTRUCTIONS} if IDL61["address"] == PROGRAM_ID else {}
 DEFAULT_RPC = "https://api.mainnet-beta.solana.com"
 
 
@@ -109,11 +119,13 @@ def decode_events(tx: Dict[str, Any]) -> List[Tuple[str, Dict[str, Any]]]:
         if not line.startswith("Program data: ") or not stack or stack[-1] != PROGRAM_ID:
             continue
         raw = base64.b64decode(line[len("Program data: "):])
-        name = EVENTS.get(raw[:8])
+        name, dec = EVENTS.get(raw[:8]), DEC
+        if not name:
+            name, dec = EVENTS61.get(raw[:8]), DEC61
         if not name:
             continue
         try:
-            value, _ = DEC.struct(name, raw, 8)
+            value, _ = dec.struct(name, raw, 8)
             out.append((name, value))
         except Exception:
             out.append(("UNDECODABLE", {"event": name, "bytes": len(raw)}))
@@ -133,13 +145,15 @@ def decode_instructions(tx: Dict[str, Any]) -> List[Dict[str, Any]]:
         if keys[ix["programIdIndex"]] != PROGRAM_ID:
             continue
         data = b58decode(ix["data"])
-        spec = INSTRUCTIONS.get(data[:8])
+        spec, dec = INSTRUCTIONS.get(data[:8]), DEC
+        if not spec:
+            spec, dec = INSTRUCTIONS61.get(data[:8]), DEC61
         if not spec:
             continue
         args, o = {}, 8
         try:
             for a in spec["args"]:
-                args[a["name"]], o = DEC.read(a["type"], data, o)
+                args[a["name"]], o = dec.read(a["type"], data, o)
         except Exception:
             args = {"UNDECODABLE": True}
         accounts = {
@@ -149,3 +163,18 @@ def decode_instructions(tx: Dict[str, Any]) -> List[Dict[str, Any]]:
         }
         out.append({"name": spec["name"], "args": args, "accounts": accounts})
     return out
+
+
+POOL_LEN_V61 = 2304  # CofferPool::LEN after MigratePoolLayoutV61
+
+
+def decode_pool(raw: bytes) -> Dict[str, Any]:
+    """Pool account in the v5/v6 layout (IDL 0.5.1) or, from 2304 bytes on, the v6.1 layout (IDL coffer_pool).
+    v6.1 renamed the range manager's leverage bounds to concentration-factor bounds; same type and meaning,
+    so they are returned under the 0.5.1 names as well."""
+    if len(raw) >= POOL_LEN_V61:
+        acc, _ = DEC61.struct("CofferPool", raw, 8)
+        acc["range_manager_max_leverage_bps"] = acc["range_manager_max_concentration_factor_bps"]
+        acc["range_manager_min_leverage_bps"] = acc["range_manager_min_concentration_factor_bps"]
+        return acc
+    return DEC.struct("CubicPool", raw, 8)[0]

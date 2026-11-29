@@ -28,7 +28,9 @@ from .chain import decode_instructions
 POOL_ADMIN = {"set_swap_fee_rate", "set_max_selloff", "set_range_manager_config", "disable_pool_admin",
               "initiate_pool_admin_transfer", "cancel_pool_admin_transfer"}
 PROTOCOL = {"set_protocol_fee_rate", "set_pool_enabled", "set_token_active", "set_swaps_enabled",
-            "set_range_manager", "collect_protocol_fees", "initialize_pool_alt"}
+            "set_range_manager", "collect_protocol_fees", "initialize_pool_alt",
+            # v6.1 (program upgraded in place, 26 Nov 2026): layout migration and the rescale of virtual balances
+            "migrate_pool_layout_v61", "rescale_virtual_balances"}
 ALERT = {"debug_withdraw_liquidity", "withdraw_sol"}
 
 

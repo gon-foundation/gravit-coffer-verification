@@ -38,8 +38,11 @@ def main() -> None:
                     f"{s['final_state_matches_chain']['result']} |")
     m = ROOT / "results" / "metrics"
     tvl = json.loads((m / "tvl.json").read_text()) if (m / "tvl.json").exists() else None
-    vols = sorted(m.glob("volume-*.json"))
+    vols = sorted(f for f in m.glob("volume-*.json") if not f.name.endswith("-v6.json"))
     vol = json.loads(vols[-1].read_text()) if vols else None
+    tvl6 = json.loads((m / "tvl-v6.json").read_text()) if (m / "tvl-v6.json").exists() else None
+    vols6 = sorted(m.glob("volume-*-v6.json"))
+    vol6 = json.loads(vols6[-1].read_text()) if vols6 else None
     lines = [
         "# Coffer × Gravit — verification report",
         "",
@@ -80,6 +83,45 @@ def main() -> None:
                   f"{vol['swaps']:,} swaps; ${vol['of_which_priced_by_stablecoin_leg']:,.0f} of it priced exactly by a "
                   f"USDC/USDT leg, the rest at a current price snapshot. Swap fees paid: ${vol['fees_usd']:,.0f}. "
                   f"Transactions missing from the evidence: {vol['transactions_missing']}."]
+    if tvl6 or vol6:
+        lines += [f"- RWA index program (`{(tvl6 or vol6)['program'][:8]}…`, separate from the main program): "
+                  + (f"TVL **${tvl6['tvl_usd_lp_reserves']:,.2f}** at slot {tvl6['slot']}" if tvl6 else "")
+                  + (f"; swap volume in the same 30 days **${vol6['volume_usd']:,.0f}** over {vol6['swaps']:,} swaps"
+                     if vol6 else "") + "."]
+    # v6.1: the main program was upgraded in place on 26 Nov 2026 (computed from the results)
+    v61_swaps = v61_gaps = 0
+    trunc_pools = []
+    for f in (ROOT / "results").glob("*/summary.json"):
+        s = json.loads(f.read_text())
+        v61_swaps += (s.get("v61") or {}).get("swaps_not_recomputed", 0)
+        v61_gaps += (s.get("v61") or {}).get("continuity_gaps", 0)
+        if s.get("balances_unknown_after_truncated_log"):
+            trunc_pools.append(s["pool"][:8])
+    migrated = rescaled = 0
+    for f in (ROOT / "results").glob("*/admin.jsonl"):
+        for line in f.read_text().splitlines():
+            ins = json.loads(line)["record"]["instruction"]
+            migrated += ins == "migrate_pool_layout_v61"
+            rescaled += ins == "rescale_virtual_balances"
+    lines += ["", "## Program upgrade v6.1 (26 November 2026)", "",
+              "- From 26 November 2026, 22:42 UTC, the main program was upgraded in place to v6.1. "
+              f"{migrated} pools were migrated to the 2304-byte layout (`migrate_pool_layout_v61`) and the virtual "
+              f"balances of {rescaled} of them were rescaled (`rescale_virtual_balances`, through the protocol "
+              "authority). In each rescale every new virtual balance equals the old one "
+              "times one multiplier, so their ratios are unchanged. These actions are listed as `RECORDED` protocol "
+              "actions.",
+              "- Since the upgrade, balances are followed from the V2 events (`SwapV2`, `LiquidityAddedV2`, "
+              "`LiquidityRemovedV2`, `VirtualBalancesRescaled`), decoded with IDL `coffer_pool` from `@coffer_so/sdk` "
+              "2.0.0 (MIT, vendored in `coffer_verify/idl/`). Every item that decoded with IDL 0.5.1 still decodes "
+              "with it.",
+              f"- Continuity: in every V2 event the balances before the action equal the replayed balances "
+              f"({v61_gaps} differences).",
+              f"- Not yet covered: the price and fee formula of v6.1 swaps. {v61_swaps} swaps after the upgrade are "
+              "followed in state but not re-computed; they are not counted in the swap results above."]
+    if trunc_pools:
+        lines += [f"- Balances unknown at the end of the evidence because Solana truncated the log of a transaction "
+                  f"that changed them: {', '.join('`' + p + '…`' for p in sorted(trunc_pools))}. The comparison "
+                  "with the chain is then `INSUFFICIENT`, never a conflict."]
     # notes computed from the results, so they stay true when the results change
     surge_checked = surge_nonzero = 0
     for f in (ROOT / "results").glob("*/swaps.jsonl"):

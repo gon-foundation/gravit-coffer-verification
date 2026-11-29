@@ -58,6 +58,17 @@ are lost. Such swaps are `INSUFFICIENT`, and the state is re-synchronised from t
 from the ledger. Token amounts are on-chain facts; USD values use Jupiter's public price API,
 recorded raw next to each result. A price feed is not on-chain evidence, and the result says so.
 
+## Program upgrade v6.1 (update of 28 Nov 2026)
+
+On 26 November 2026, 22:42 UTC, Coffer upgraded the main program in place to contract version v6.1:
+27 pools were migrated to the 2304-byte layout (`migrate_pool_layout_v61`) and the virtual balances of
+two pools were multiplied by one factor (`rescale_virtual_balances`, through the protocol authority).
+The new interface (IDL `coffer_pool`, shipped in the MIT-licensed `@coffer_so/sdk` 2.0.0, vendored as
+`coffer_pool-v6.1-sdk2.0.0.json` with its licence) is used only for discriminators IDL 0.5.1 does not
+know, so every earlier result is unchanged. Balances after the upgrade follow the V2 events; the price
+and fee formula of v6.1 swaps is not yet re-computed, and the report counts these swaps separately.
+When a truncated log leaves the balances unknown, the comparison with the chain is `INSUFFICIENT`.
+
 ## RWA index pools (C-03, first replay, 26 Oct 2026)
 
 Coffer's RWA index pools run contract version v6 under a new program,

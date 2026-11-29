@@ -26,7 +26,7 @@ if __name__ == "__main__" and len(sys.argv) > 2 and "COFFER_PROGRAM" not in os.e
         os.environ["COFFER_PROGRAM"] = json.loads(_snap.read_text()).get("owner", "")
 
 from .admin import admin_actions
-from .chain import DEC, account_snapshot, fetch_transaction, signatures
+from .chain import DEC, account_snapshot, decode_events, decode_pool, fetch_transaction, signatures
 from .swaps import verify_swaps
 from .verify import replay, sha256_json
 
@@ -80,7 +80,7 @@ def cross_check(pool: str, fs: dict) -> dict:
     snap = json.loads(path.read_text())
     if legacy_layout(snap):
         return {"result": "INSUFFICIENT", "detail": "account in the pre-v5 layout (never migrated); not decodable with IDL 0.5.1"}
-    acc, _ = DEC.struct("CubicPool", base64.b64decode(snap["data"]), 8)
+    acc = decode_pool(base64.b64decode(snap["data"]))
     n = acc["token_count"]
     chain = {
         "weights": [t["config"]["normalized_weight"] for t in acc["tokens"][:n]],
@@ -124,7 +124,7 @@ def verify(pool: str) -> int:
     snap = json.loads(acc_path.read_text()) if acc_path.exists() else None
     from_genesis = not snap or not snap.get("evidence_from_unix_time")
     legacy = bool(snap) and legacy_layout(snap)
-    acc = DEC.struct("CubicPool", base64.b64decode(snap["data"]), 8)[0] if snap and not legacy else None
+    acc = decode_pool(base64.b64decode(snap["data"])) if snap and not legacy else None
     out = replay(pool, txs, acc, from_genesis)
     d = ROOT / "results" / pool
     d.mkdir(parents=True, exist_ok=True)
@@ -159,6 +159,10 @@ def verify(pool: str) -> int:
         "results": counts,
         "rejected_by_program": out["rejected_updates"],
         "undecodable_items": out["undecodable_items"],
+        "v61": {"continuity_gaps": out["v61_continuity_gaps"],
+                "swaps_not_recomputed": sum(1 for tx in txs if not (tx.get("meta") or {}).get("err")
+                                            for n, e in decode_events(tx) if n == "SwapV2" and e.get("pool") == pool)},
+        "balances_unknown_after_truncated_log": out["balances_unknown_after_truncated_log"],
         "chain_head": prev,
         "final_state": out["final_state"],
     }

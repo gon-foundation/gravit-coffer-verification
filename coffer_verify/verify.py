@@ -56,6 +56,8 @@ class PoolState:
         self.vb: Optional[List[int]] = None
         self.actual: Optional[List[int]] = None
         self.last_update = 0
+        self.continuity_gaps = 0
+        self.truncated_after: Optional[str] = None  # last transaction whose truncated log left the balances unknown  # v6.1 events whose "before" values differ from the replayed state
 
 
 def check_update(st: PoolState, ix: Dict[str, Any], ts: int) -> List[Dict[str, Any]]:
@@ -209,6 +211,7 @@ def replay(pool: str, txs: List[Dict[str, Any]], acc: Optional[Dict[str, Any]] =
             continue
         events = decode_events(tx)
         undecodable += sum(1 for n, _ in events if n == "UNDECODABLE")
+        truncated = "Log truncated" in ((tx.get("meta") or {}).get("logMessages") or [])
         for ix in ixs:
             a = ix["args"]
             if "UNDECODABLE" in a:
@@ -249,10 +252,35 @@ def replay(pool: str, txs: List[Dict[str, Any]], acc: Optional[Dict[str, Any]] =
                         st.weights[c["index"]] = c["new_value"]
                 st.last_update = ts
         for n, e in events:
-            if n == "PoolStateLog" and e["pool"] == pool:
+            if e.get("pool") != pool:
+                continue
+            if n == "PoolStateLog":
                 st.vb, st.actual = list(e["virtual_balances"]), list(e["actual_balances"])
+            # v6.1 (program upgraded in place on 26 Nov 2026): balances come from the V2 events
+            elif n == "VirtualBalancesRescaled":
+                if st.vb is not None and list(e["old_virtual_balances"]) != st.vb[:len(e["old_virtual_balances"])]:
+                    st.continuity_gaps += 1
+                st.vb = list(e["new_virtual_balances"])
+            elif n in ("LiquidityAddedV2", "LiquidityRemovedV2"):
+                if st.vb is not None and list(e["virtual_balances_before"]) != st.vb:
+                    st.continuity_gaps += 1
+                st.vb, st.actual = list(e["virtual_balances_after"]), list(e["actual_balances_after"])
+            elif n == "SwapV2" and st.vb is not None and st.actual is not None:
+                for side, i in (("in", e["token_in_index"]), ("out", e["token_out_index"])):
+                    if i < len(st.vb):
+                        b, a = e[side + "_before"], e[side + "_after"]
+                        if (st.vb[i], st.actual[i]) != (b["virtual_balance"], b["actual_balance"]):
+                            st.continuity_gaps += 1
+                        st.vb[i], st.actual[i] = a["virtual_balance"], a["actual_balance"]
+        # Solana cut this transaction's log: events after the cut are lost, so the balances after a pool
+        # instruction in it cannot be rebuilt from the log. They stay unknown (a gap, never a conflict)
+        # until a later event states the full balances again.
+        if truncated and ixs:
+            st.vb = st.actual = None
+            st.truncated_after = sig
     return {"pool": pool, "records": records, "rejected_updates": rejected,
-            "undecodable_items": undecodable,
+            "undecodable_items": undecodable, "v61_continuity_gaps": st.continuity_gaps,
+            "balances_unknown_after_truncated_log": st.truncated_after if st.vb is None else None,
             "final_state": {"weights": st.weights, "virtual_balances": st.vb, "actual_balances": st.actual,
                             "range_manager": st.manager, "enabled": st.enabled, "config": st.cfg,
                             "last_update": st.last_update}}
