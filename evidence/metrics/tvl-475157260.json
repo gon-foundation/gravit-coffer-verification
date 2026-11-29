@@ -1,0 +1,650 @@
+{
+ "decimals": {
+  "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": 9,
+  "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe": 6,
+  "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj": 6,
+  "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 6,
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 6,
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 6,
+  "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD": 6,
+  "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": 6,
+  "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": 8,
+  "Xs58CxmUcgT17reeVV64se747XuRfjsJQnpb8DX9TDq": 8,
+  "XsAk6BoV4kBXUM6WXodKyM21CN92G9jArwAzFvbh3LX": 8,
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": 8,
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": 8,
+  "XsJBX1kSf58ymLVKFSm2MkbLtsPiVRMWTvkvF7TSiVT": 8,
+  "XsNNMt7WTNA2sV3jrb1NNfNgapxRF5i4i6GcnTRRHts": 8,
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": 8,
+  "XsXJBom7kFSxA6hc2ArzUwe6o6zyRU1AdHTfvev1HkG": 8,
+  "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": 8,
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": 8,
+  "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh": 8,
+  "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV": 8,
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": 8,
+  "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": 8,
+  "Xss5mnWWwgwVc6d7dibSqcb43fbmjXAnuRaJ6ZF2iXQ": 8,
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": 8,
+  "XsvP4b65AoC8f2hEuXj3yAKzRCLtW4aCQupZcuK1vAe": 8,
+  "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": 9
+ },
+ "fetched_at": "2026-11-29T00:34:55Z",
+ "pools": {
+  "2LPi3r6gWjZr4N13186X63RnGVryR9TpSymQhn24Vebo": [
+   {
+    "actual": 2,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 2,
+    "fees": 0,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   },
+   {
+    "actual": 2,
+    "fees": 0,
+    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH"
+   },
+   {
+    "actual": 2,
+    "fees": 0,
+    "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD"
+   },
+   {
+    "actual": 2,
+    "fees": 0,
+    "mint": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj"
+   }
+  ],
+  "2cXU1M9X6Wmg8wMY6g5SGvEtDYu7wcRypXEvem9kFhEL": [
+   {
+    "actual": 31847,
+    "fees": 91789,
+    "mint": "XsXJBom7kFSxA6hc2ArzUwe6o6zyRU1AdHTfvev1HkG"
+   },
+   {
+    "actual": 23002,
+    "fees": 0,
+    "mint": "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh"
+   },
+   {
+    "actual": 13315,
+    "fees": 0,
+    "mint": "XsNNMt7WTNA2sV3jrb1NNfNgapxRF5i4i6GcnTRRHts"
+   },
+   {
+    "actual": 17184,
+    "fees": 0,
+    "mint": "Xs58CxmUcgT17reeVV64se747XuRfjsJQnpb8DX9TDq"
+   },
+   {
+    "actual": 9804,
+    "fees": 72735,
+    "mint": "XsAk6BoV4kBXUM6WXodKyM21CN92G9jArwAzFvbh3LX"
+   }
+  ],
+  "4KPH6NjaQqVdpNvGoka69Lo6WsuNwQq6BWJVwU4NhZh2": [
+   {
+    "actual": 250,
+    "fees": 0,
+    "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL"
+   },
+   {
+    "actual": 2476,
+    "fees": 0,
+    "mint": "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo"
+   },
+   {
+    "actual": 3,
+    "fees": 0,
+    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe"
+   }
+  ],
+  "4nKuFAyLARPCmSNZzdU3K9X4tfy3XvaZbQ4iqzKSx4Ta": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1"
+   }
+  ],
+  "8tuEYn9nAc7ZdqAd6X18mWbUxFQPzVxXaDTVDnAaxE7q": [
+   {
+    "actual": 13219,
+    "fees": 0,
+    "mint": "XsJBX1kSf58ymLVKFSm2MkbLtsPiVRMWTvkvF7TSiVT"
+   },
+   {
+    "actual": 323234,
+    "fees": 0,
+    "mint": "XsvP4b65AoC8f2hEuXj3yAKzRCLtW4aCQupZcuK1vAe"
+   },
+   {
+    "actual": 11399,
+    "fees": 0,
+    "mint": "Xss5mnWWwgwVc6d7dibSqcb43fbmjXAnuRaJ6ZF2iXQ"
+   },
+   {
+    "actual": 3286,
+    "fees": 0,
+    "mint": "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV"
+   }
+  ],
+  "Eyf6zRCBt98kEYoRUr1ZhgkHA1FjEkDC2ot4ySnvWMKq": [
+   {
+    "actual": 102142,
+    "fees": 2484840,
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+   },
+   {
+    "actual": 45553,
+    "fees": 642795,
+    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN"
+   },
+   {
+    "actual": 18417,
+    "fees": 284059,
+    "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu"
+   },
+   {
+    "actual": 19569,
+    "fees": 387744,
+    "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX"
+   },
+   {
+    "actual": 18464,
+    "fees": 536598,
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+   },
+   {
+    "actual": 37149,
+    "fees": 467627,
+    "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg"
+   }
+  ],
+  "FJ3J74e8Mz1MaqP8fp2dutd4sC5xAnwpJWTPuZDVD53E": [
+   {
+    "actual": 5001,
+    "fees": 0,
+    "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo"
+   },
+   {
+    "actual": 500,
+    "fees": 0,
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+   },
+   {
+    "actual": 6,
+    "fees": 0,
+    "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv"
+   }
+  ],
+  "HGbQ74sgfvyhyEBgPwtKBge2HFcnZbHXTCSA2QdBTHA3": [
+   {
+    "actual": 57650,
+    "fees": 92056,
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+   },
+   {
+    "actual": 14198,
+    "fees": 26250,
+    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN"
+   },
+   {
+    "actual": 2656,
+    "fees": 28898,
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+   },
+   {
+    "actual": 62927,
+    "fees": 51776,
+    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ"
+   },
+   {
+    "actual": 115282,
+    "fees": 90554,
+    "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1"
+   }
+  ]
+ },
+ "prices_raw": {
+  "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": {
+   "blockId": 474966500,
+   "createdAt": "2026-11-13T19:52:52Z",
+   "decimals": 9,
+   "liquidity": 150.6577172358757,
+   "priceChange24h": 0.28228953945093,
+   "stockData": {
+    "id": "ondo",
+    "mcap": 1228127092135.1199,
+    "price": 91.406,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 92.1050884369909
+  },
+  "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe": {
+   "blockId": 475157075,
+   "createdAt": "2026-11-04T22:07:49Z",
+   "decimals": 6,
+   "liquidity": 4026626.0026228325,
+   "priceChange24h": 0.5630966507594791,
+   "stockData": {
+    "id": "backpack",
+    "mcap": 1228127092135.1199,
+    "price": 91.406,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 91.55697294551524
+  },
+  "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj": {
+   "blockId": 475155620,
+   "createdAt": "2025-05-11T21:08:15Z",
+   "decimals": 6,
+   "liquidity": 6123788.404914394,
+   "priceChange24h": 0.007206030951231411,
+   "usdPrice": 1.194885351229587
+  },
+  "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": {
+   "blockId": 475157232,
+   "createdAt": "2025-08-28T23:13:34Z",
+   "decimals": 6,
+   "liquidity": 7700805.969412276,
+   "priceChange24h": -0.006937559087335243,
+   "usdPrice": 0.9995491538166541
+  },
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+   "blockId": 475157257,
+   "createdAt": "2024-06-05T08:55:25.527Z",
+   "decimals": 6,
+   "liquidity": 344060452.6603743,
+   "priceChange24h": -0.001073258189247594,
+   "usdPrice": 0.9997663922151497
+  },
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+   "blockId": 475157257,
+   "createdAt": "2024-06-07T12:00:18.76Z",
+   "decimals": 6,
+   "liquidity": 27907010.57716512,
+   "priceChange24h": 0.014794659003961081,
+   "usdPrice": 0.9990223689260269
+  },
+  "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD": {
+   "blockId": 475157247,
+   "createdAt": "2025-12-23T08:33:55Z",
+   "decimals": 6,
+   "liquidity": 18354781.57389322,
+   "priceChange24h": -0.0041005483531918255,
+   "usdPrice": 0.9995231276821528
+  },
+  "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
+   "blockId": 475157015,
+   "createdAt": "2026-06-18T07:12:28Z",
+   "decimals": 6,
+   "liquidity": 1121759.640843642,
+   "priceChange24h": -0.8678883132602386,
+   "stockData": {
+    "id": "backpack",
+    "mcap": 3633882030000,
+    "price": 149.81,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 147.4853187144768
+  },
+  "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": {
+   "blockId": 475155724,
+   "createdAt": "2025-06-11T09:30:38Z",
+   "decimals": 8,
+   "liquidity": 296904.0863254437,
+   "priceChange24h": -0.15908323148025688,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 2747834706320.72,
+    "price": 255.163,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 253.70033155340317
+  },
+  "Xs58CxmUcgT17reeVV64se747XuRfjsJQnpb8DX9TDq": {
+   "blockId": 464995113,
+   "createdAt": "2026-06-24T09:58:02Z",
+   "decimals": 8,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 72003.38824283,
+    "multiplier": 1.004637955513,
+    "newMultiplier": 1.0092346613676901,
+    "newMultiplierEffectiveAt": "2026-11-14T01:30:00Z",
+    "totalSupplyPrescaled": 72003.38824283,
+    "usdPricePrescaled": 145.71271434376322
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 161743435797.6,
+    "price": 138.079,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 144.3794192980817
+  },
+  "XsAk6BoV4kBXUM6WXodKyM21CN92G9jArwAzFvbh3LX": {
+   "blockId": 474528574,
+   "createdAt": "2026-03-20T15:09:40Z",
+   "decimals": 8,
+   "liquidity": 200.18815889671464,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 60999.99999998,
+    "multiplier": 1.003415371022,
+    "newMultiplier": 1.0063282602985992,
+    "newMultiplierEffectiveAt": "2026-09-23T23:55:00Z",
+    "totalSupplyPrescaled": 60999.99999998,
+    "usdPricePrescaled": 159.07638889029207
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 4196036120,
+    "price": 170.61,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 158.07604254608796
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "blockId": 475157018,
+   "createdAt": "2025-06-11T09:36:43Z",
+   "decimals": 8,
+   "liquidity": 439466.13618303306,
+   "priceChange24h": -0.22770652394442917,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 160402.26949482,
+    "multiplier": 1.001926722393864,
+    "newMultiplier": 1.0023772500603487,
+    "newMultiplierEffectiveAt": "2026-09-04T00:30:00Z",
+    "totalSupplyPrescaled": 160402.26949482,
+    "usdPricePrescaled": 275.355738387147
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 3380358239999.9995,
+    "price": 275.94,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 274.70270137372836
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "blockId": 475157168,
+   "createdAt": "2025-06-11T09:41:10Z",
+   "decimals": 8,
+   "liquidity": 1884096.0965794679,
+   "priceChange24h": 0.004152123765903997,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1581103178400,
+    "price": 398.787,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 398.3947218135597
+  },
+  "XsJBX1kSf58ymLVKFSm2MkbLtsPiVRMWTvkvF7TSiVT": {
+   "blockId": 473515605,
+   "createdAt": "2026-09-18T16:00:20Z",
+   "decimals": 8,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 223100966129.52002,
+    "price": 90.037,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 84.99730277103086
+  },
+  "XsNNMt7WTNA2sV3jrb1NNfNgapxRF5i4i6GcnTRRHts": {
+   "blockId": 474744057,
+   "createdAt": "2025-06-11T09:34:20Z",
+   "decimals": 8,
+   "liquidity": 2367.147974722224,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 94783.98361646,
+    "multiplier": 1.0295541831890767,
+    "newMultiplier": 1.03548961331079,
+    "newMultiplierEffectiveAt": "2026-11-18T01:30:00Z",
+    "totalSupplyPrescaled": 94783.98361646,
+    "usdPricePrescaled": 219.410293626456
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 414543845590.69995,
+    "price": 213.699,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 211.8903857711633
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "blockId": 475157207,
+   "createdAt": "2025-06-11T09:39:42Z",
+   "decimals": 8,
+   "liquidity": 491101.2446271648,
+   "priceChange24h": -2.0345044829815295,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 34725950112.700005,
+    "price": 81.774,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 80.35576497788323
+  },
+  "XsXJBom7kFSxA6hc2ArzUwe6o6zyRU1AdHTfvev1HkG": {
+   "blockId": 464994499,
+   "createdAt": "2026-09-18T15:29:30Z",
+   "decimals": 8,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1837507431,
+    "price": 138.575,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 157.57217307721322
+  },
+  "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": {
+   "blockId": 475154010,
+   "createdAt": "2026-11-02T19:45:42Z",
+   "decimals": 8,
+   "liquidity": 138532.20824600107,
+   "priceChange24h": 0.5882109239634778,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1228127092135.1199,
+    "price": 91.406,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 91.57724111194199
+  },
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
+   "blockId": 475157176,
+   "createdAt": "2025-06-11T09:38:40Z",
+   "decimals": 8,
+   "liquidity": 649874.9750198032,
+   "priceChange24h": -0.2656386469266992,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 72376.12571131,
+    "multiplier": 1.002298265651938,
+    "newMultiplier": 1.0028515433272898,
+    "newMultiplierEffectiveAt": "2026-09-19T00:30:00Z",
+    "totalSupplyPrescaled": 72376.12571131,
+    "usdPricePrescaled": 627.1356448824979
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1607773498486.8801,
+    "price": 629.124,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 625.3524253467958
+  },
+  "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh": {
+   "blockId": 474898447,
+   "createdAt": "2025-06-11T09:41:44Z",
+   "decimals": 8,
+   "liquidity": 8612.503001032688,
+   "priceChange24h": 0.22988309347550437,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 119747.65291654,
+    "multiplier": 1.017648970535191,
+    "newMultiplier": 1.022117105120925,
+    "newMultiplierEffectiveAt": "2026-11-14T01:30:00Z",
+    "totalSupplyPrescaled": 119747.65291654,
+    "usdPricePrescaled": 165.82312784250578
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 653409851079.92,
+    "price": 161.998,
+    "updatedAt": "2026-11-29T00:34:23.428Z"
+   },
+   "usdPrice": 162.2349601740473
+  },
+  "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV": {
+   "blockId": 475151004,
+   "createdAt": "2025-09-22T12:35:04Z",
+   "decimals": 8,
+   "liquidity": 31721.722005293355,
+   "priceChange24h": 3.8027511482581793,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 46471.21344223,
+    "multiplier": 1.004065035082054,
+    "newMultiplier": 1.0061874479320332,
+    "newMultiplierEffectiveAt": "2026-09-16T00:30:00Z",
+    "totalSupplyPrescaled": 46471.21344223,
+    "usdPricePrescaled": 367.44100676207734
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1832588367699.96,
+    "price": 353.016,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 365.1814654588074
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "blockId": 475157205,
+   "createdAt": "2025-06-11T09:39:59Z",
+   "decimals": 8,
+   "liquidity": 2668878.2012068285,
+   "priceChange24h": -0.7616449746946877,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 528926.82160631,
+    "multiplier": 1.0009180758490996,
+    "newMultiplier": 1.001701196801074,
+    "newMultiplierEffectiveAt": "2026-09-10T00:30:00Z",
+    "totalSupplyPrescaled": 528926.82160631,
+    "usdPricePrescaled": 147.81449411096156
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 3633882030000,
+    "price": 149.81,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 147.56345962549125
+  },
+  "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": {
+   "blockId": 475155371,
+   "createdAt": "2025-06-11T09:39:32Z",
+   "decimals": 8,
+   "liquidity": 622165.5813365636,
+   "priceChange24h": -0.3355368906425937,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 104968.38982005,
+    "multiplier": 1.0059033904787456,
+    "newMultiplier": 1.0072609810787718,
+    "newMultiplierEffectiveAt": "2026-11-19T01:30:00Z",
+    "totalSupplyPrescaled": 104968.38982005,
+    "usdPricePrescaled": 497.03652674427155
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 3659999984953.2,
+    "price": 495.775,
+    "updatedAt": "2026-11-29T00:34:23.426Z"
+   },
+   "usdPrice": 493.45356971134504
+  },
+  "Xss5mnWWwgwVc6d7dibSqcb43fbmjXAnuRaJ6ZF2iXQ": {
+   "blockId": 463375709,
+   "createdAt": "2026-09-18T15:52:55Z",
+   "decimals": 8,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 68411254336.35,
+    "price": 105.176,
+    "updatedAt": "2026-11-29T00:34:23.429Z"
+   },
+   "usdPrice": 113.91793254916925
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "blockId": 475156309,
+   "createdAt": "2025-06-11T09:57:29Z",
+   "decimals": 8,
+   "liquidity": 1519961.8678496839,
+   "priceChange24h": -1.1160531125083888,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 12645502496.16,
+    "price": 49.54,
+    "updatedAt": "2026-11-29T00:34:23.426Z"
+   },
+   "usdPrice": 49.022112284382594
+  },
+  "XsvP4b65AoC8f2hEuXj3yAKzRCLtW4aCQupZcuK1vAe": {
+   "blockId": 474451419,
+   "createdAt": "2026-07-31T11:42:03Z",
+   "decimals": 8,
+   "liquidity": 124.63594885385653,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 91380627049.38129,
+    "price": 3.5500389482690364,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 3.5792542038965687
+  },
+  "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
+   "blockId": 474996499,
+   "createdAt": "2025-12-31T17:30:27Z",
+   "decimals": 9,
+   "liquidity": 2442.4164467759547,
+   "priceChange24h": -0.6225512941259087,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 5540.213058912,
+    "multiplier": 1.0017152487959897,
+    "newMultiplier": 1.0017152487959897,
+    "newMultiplierEffectiveAt": "2026-09-10T00:04:05Z",
+    "totalSupplyPrescaled": 5540.213058912,
+    "usdPricePrescaled": 148.4750712033101
+   },
+   "stockData": {
+    "id": "ondo",
+    "mcap": 3633882030000,
+    "price": 149.81,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 148.22083559351773
+  }
+ },
+ "slot": 475157260
+}

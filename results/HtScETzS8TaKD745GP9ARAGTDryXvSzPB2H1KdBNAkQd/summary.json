@@ -1,6 +1,6 @@
 {
  "admin_actions": {
-  "actions": 9,
+  "actions": 12,
   "admin_now": "6NAL3YafKj9NPv3bkvdTxph33VGM9ayoJRNaTeBhTAaz",
   "alerts": 0,
   "by_obligation": {
@@ -9,31 +9,32 @@
     "VERIFIED": 2
    },
    "COF-ADM-PROTO": {
-    "RECORDED": 6
+    "RECORDED": 9
    }
   },
-  "chain_head": "e9d676d2a4defef1f993f8f51d4941292b6598135b4c2f69785e627f2a1a7809"
+  "chain_head": "8496f9cef550f402968a8ab4384d0fec15c91ef973e67387e66cc84b59f00727"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "64c0a1a2b99304c95eb5a1074d012ebe092e96acf215808252d8f93fe53bcad5",
  "evidence": {
   "file": "evidence/HtScETzS8TaKD745GP9ARAGTDryXvSzPB2H1KdBNAkQd/transactions.jsonl.gz",
   "first_slot": 451334709,
   "from": "pool creation",
-  "last_slot": 461666701,
-  "transactions": 175
+  "last_slot": 474320622,
+  "transactions": 186
  },
  "final_state": {
   "actual_balances": [
-   30921,
-   31260,
-   321405,
-   253294,
-   230018,
-   264733,
-   38,
-   39,
-   38,
-   37
+   374,
+   0,
+   745925,
+   469118,
+   515905,
+   683091,
+   4,
+   1,
+   6,
+   3
   ],
   "config": {
    "max_leverage_bps": 1000000,
@@ -46,16 +47,16 @@
   "last_update": 1790849265,
   "range_manager": "4pWR6uiv9L1XzfgqPSvESp72mXa4dRUH41q5LkLsSxvt",
   "virtual_balances": [
-   598185,
-   598790,
-   5051179,
-   3880994,
-   3596998,
-   4177301,
-   718,
-   720,
-   718,
-   721
+   567638,
+   567530,
+   5475699,
+   4096818,
+   3882885,
+   4595659,
+   684,
+   682,
+   686,
+   687
   ],
   "weights": [
    1000,
@@ -73,7 +74,7 @@
  "final_state_matches_chain": {
   "differences": {},
   "result": "VERIFIED",
-  "snapshot_slot": 461823507
+  "snapshot_slot": 474918193
  },
  "pool": "HtScETzS8TaKD745GP9ARAGTDryXvSzPB2H1KdBNAkQd",
  "range_manager_updates": 3,
@@ -84,29 +85,33 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 106
+    "VERIFIED": 114
    },
    "COF-POST": {
-    "VERIFIED": 106
+    "VERIFIED": 114
    },
    "COF-PRICE": {
-    "VERIFIED": 106
+    "VERIFIED": 114
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 106
+    "NOT_APPLICABLE": 114
    }
   },
-  "chain_head": "0ff5d8f24318983aaadc341ec10d68357706cda45eb296f551b2ce858f5517bf",
+  "chain_head": "0efa79937c672ac4f1a7c832a3c86de9a1381a29dcfc19f9b41bd2ac2b249afd",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 232,
+   "VERIFIED": 248,
    "examples": [],
    "skipped_truncated_logs": 1
   },
   "results": {
-   "VERIFIED": 106
+   "VERIFIED": 114
   },
-  "swaps": 106
+  "swaps": 114
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }

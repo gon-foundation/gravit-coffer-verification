@@ -1,34 +1,35 @@
 {
  "admin_actions": {
-  "actions": 3,
+  "actions": 6,
   "admin_now": null,
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-PROTO": {
-    "RECORDED": 3
+    "RECORDED": 6
    }
   },
-  "chain_head": "f4f8ea0df9ba883020119dc3f3401bbf78bf2ab7196937b4252dbaf0ad10c6d5"
+  "chain_head": "6688db7cbef73cfdd5b33695e12e1d03bd2fc087ec9eb6c1066e9c0e89ae24b7"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/CSgrEBxsghBsY1oXycBEhZVTd5PEbZuWFDZHHrtFF7yb/transactions.jsonl.gz",
   "first_slot": 446279593,
   "from": 1789164000,
-  "last_slot": 461814606,
-  "transactions": 6478
+  "last_slot": 474726905,
+  "transactions": 9723
  },
  "final_state": {
   "actual_balances": [
-   815537974,
-   6891967782,
-   679093955,
-   1007811215457,
-   4643,
-   257752496,
-   15486341561028,
-   2150715380,
-   47059160854
+   215127299,
+   8050426588,
+   276683048,
+   1718870082666,
+   0,
+   485171917,
+   17385973620424,
+   2046661397,
+   73984369441
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -41,15 +42,15 @@
   "last_update": 0,
   "range_manager": "6NAL3YafKj9NPv3bkvdTxph33VGM9ayoJRNaTeBhTAaz",
   "virtual_balances": [
-   2491463821,
-   19975454326,
-   2851395330,
-   1847877236637,
-   496700904,
-   473670685,
-   26176264211992,
-   4408226574,
-   92620063772
+   1891053151,
+   21133913134,
+   2448984424,
+   2558936103975,
+   496696262,
+   701090106,
+   28075896273027,
+   4304172591,
+   119545272366
   ],
   "weights": [
    2500,
@@ -74,30 +75,38 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 6481
+    "VERIFIED": 9610
    },
    "COF-POST": {
-    "NOT_APPLICABLE": 1,
-    "VERIFIED": 6480
+    "INSUFFICIENT": 11,
+    "NOT_APPLICABLE": 21,
+    "VERIFIED": 9578
    },
    "COF-PRICE": {
-    "VERIFIED": 6481
+    "INSUFFICIENT": 11,
+    "VERIFIED": 9599
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 5916,
-    "VERIFIED": 565
+    "NOT_APPLICABLE": 8803,
+    "VERIFIED": 796
    }
   },
-  "chain_head": "4fea0093ba82ed1bfe3cfeff11fff6fdabff841c1122d7d99a08cd978217c7ba",
+  "chain_head": "fde2ba824bc1d0a2d013fcf424e7066af2459299a35741396ac794a38b9dcfe7",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 12973,
-   "examples": []
+   "VERIFIED": 19193,
+   "examples": [],
+   "skipped_truncated_logs": 31
   },
   "results": {
-   "VERIFIED": 6481
+   "INSUFFICIENT": 11,
+   "VERIFIED": 9599
   },
-  "swaps": 6481
+  "swaps": 9610
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 104
+ }
 }

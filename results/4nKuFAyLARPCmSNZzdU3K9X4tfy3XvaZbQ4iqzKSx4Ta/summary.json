@@ -13,6 +13,7 @@
   },
   "chain_head": "896cbf584f66947396117c4f33fd736dd1e15c574220e1ca4ec9560aa18b15eb"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/4nKuFAyLARPCmSNZzdU3K9X4tfy3XvaZbQ4iqzKSx4Ta/transactions.jsonl.gz",
@@ -57,7 +58,7 @@
  "final_state_matches_chain": {
   "differences": {},
   "result": "VERIFIED",
-  "snapshot_slot": 461789156
+  "snapshot_slot": 474670418
  },
  "pool": "4nKuFAyLARPCmSNZzdU3K9X4tfy3XvaZbQ4iqzKSx4Ta",
  "range_manager_updates": 0,
@@ -74,5 +75,9 @@
   "results": {},
   "swaps": 0
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }

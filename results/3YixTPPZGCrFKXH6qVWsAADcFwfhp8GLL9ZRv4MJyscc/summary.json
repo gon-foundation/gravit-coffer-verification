@@ -1,6 +1,6 @@
 {
  "admin_actions": {
-  "actions": 5,
+  "actions": 8,
   "admin_now": null,
   "alerts": 0,
   "by_obligation": {
@@ -8,25 +8,26 @@
     "INSUFFICIENT": 1
    },
    "COF-ADM-PROTO": {
-    "RECORDED": 4
+    "RECORDED": 7
    }
   },
-  "chain_head": "57d70b34ab7040a3f3de1214644557567b5905987e16d3c40301f77096b69878"
+  "chain_head": "e91a0b8e007b23fed8df4e15e17ed98aadefc188520eb281a4a617aab6218e9e"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/3YixTPPZGCrFKXH6qVWsAADcFwfhp8GLL9ZRv4MJyscc/transactions.jsonl.gz",
   "first_slot": 446812733,
   "from": 1789164000,
-  "last_slot": 461775665,
-  "transactions": 4235
+  "last_slot": 474320517,
+  "transactions": 4498
  },
  "final_state": {
   "actual_balances": [
-   690554,
-   114,
-   673,
-   2551757
+   3203453,
+   113,
+   456,
+   131
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -39,10 +40,10 @@
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
   "virtual_balances": [
-   2926993867,
-   2966049196,
-   2255700154,
-   904632817
+   2899075252,
+   2935204353,
+   2232242236,
+   892700177
   ],
   "weights": [
    3250,
@@ -62,30 +63,34 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 1467
+    "VERIFIED": 1726
    },
    "COF-POST": {
     "NOT_APPLICABLE": 2,
-    "VERIFIED": 1465
+    "VERIFIED": 1724
    },
    "COF-PRICE": {
-    "VERIFIED": 1467
+    "VERIFIED": 1726
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 1467
+    "NOT_APPLICABLE": 1726
    }
   },
-  "chain_head": "584a70b710e8f2a9c91a31ff8f1893adb86b91c8b1d24011da8f18eadd7c4015",
+  "chain_head": "2ce1f8f4c33861c8b5b51cdaf669cbb0ffbb3bac42c489774669f59fc24a4084",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 13986,
+   "VERIFIED": 14508,
    "examples": [],
    "skipped_truncated_logs": 1
   },
   "results": {
-   "VERIFIED": 1467
+   "VERIFIED": 1726
   },
-  "swaps": 1467
+  "swaps": 1726
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }

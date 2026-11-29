@@ -1,12 +1,12 @@
 {
  "admin_actions": {
-  "actions": 5,
+  "actions": 6,
   "admin_now": "4vPXU53SbsgsDjcpS4T2UQvsZShZcEEMTSvjxoTHUKRn",
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-AUTH": {
     "RECORDED": 1,
-    "VERIFIED": 1
+    "VERIFIED": 2
    },
    "COF-ADM-PROTO": {
     "RECORDED": 2
@@ -15,23 +15,24 @@
     "VERIFIED": 1
    }
   },
-  "chain_head": "00fa2b4cf51f891a39799981893d016e264c279ea6bae88bf09cead08bf326b4"
+  "chain_head": "c3a52452288c76aec67de7f272dc876842b12eae9793ead6e581b30f7bbd3817"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/HGbQ74sgfvyhyEBgPwtKBge2HFcnZbHXTCSA2QdBTHA3/transactions.jsonl.gz",
   "first_slot": 455267092,
   "from": "pool creation",
-  "last_slot": 461746130,
-  "transactions": 17
+  "last_slot": 474568271,
+  "transactions": 164
  },
  "final_state": {
   "actual_balances": [
-   151554604,
-   63671628,
-   60675707,
-   111029626,
-   201456777
+   57650,
+   14198,
+   2656,
+   62927,
+   115282
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -44,11 +45,11 @@
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
   "virtual_balances": [
-   451196329,
-   194089044,
-   181000099,
-   333088878,
-   605286471
+   152163,
+   55336,
+   40622,
+   132969,
+   242658
   ],
   "weights": [
    3000,
@@ -61,7 +62,7 @@
  "final_state_matches_chain": {
   "differences": {},
   "result": "VERIFIED",
-  "snapshot_slot": 461789287
+  "snapshot_slot": 474972720
  },
  "pool": "HGbQ74sgfvyhyEBgPwtKBge2HFcnZbHXTCSA2QdBTHA3",
  "range_manager_updates": 0,
@@ -70,28 +71,32 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 5
+    "VERIFIED": 150
    },
    "COF-POST": {
-    "VERIFIED": 5
+    "VERIFIED": 150
    },
    "COF-PRICE": {
-    "VERIFIED": 5
+    "VERIFIED": 150
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 5
+    "NOT_APPLICABLE": 150
    }
   },
-  "chain_head": "04261b8e0680552149f8b3c11b7460cbac510bc1cfd6a425fb7cab5ad9023b38",
+  "chain_head": "5d2b081c133046f256ba9ceb55d8cd8310bc1f8a7d028738bdc08701db9c32e2",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 20,
+   "VERIFIED": 315,
    "examples": []
   },
   "results": {
-   "VERIFIED": 5
+   "VERIFIED": 150
   },
-  "swaps": 5
+  "swaps": 150
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }

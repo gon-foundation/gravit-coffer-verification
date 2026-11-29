@@ -1,27 +1,28 @@
 {
  "admin_actions": {
-  "actions": 3,
+  "actions": 6,
   "admin_now": null,
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-PROTO": {
-    "RECORDED": 3
+    "RECORDED": 6
    }
   },
-  "chain_head": "f4f8ea0df9ba883020119dc3f3401bbf78bf2ab7196937b4252dbaf0ad10c6d5"
+  "chain_head": "6688db7cbef73cfdd5b33695e12e1d03bd2fc087ec9eb6c1066e9c0e89ae24b7"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/AL4yxA4o28c3dPwDSQm7VN1fxNeVfim13qzKkJfs4cKe/transactions.jsonl.gz",
   "first_slot": 446265808,
   "from": 1789164000,
-  "last_slot": 461799439,
-  "transactions": 8804
+  "last_slot": 474869323,
+  "transactions": 10127
  },
  "final_state": {
   "actual_balances": [
-   12989778833,
-   25482392243
+   3898296330,
+   5744251469
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -34,8 +35,8 @@
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
   "virtual_balances": [
-   9385058255113,
-   9397550308685
+   2352223727297,
+   2354069542160
   ],
   "weights": [
    5000,
@@ -53,29 +54,34 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 8785
+    "VERIFIED": 10050
    },
    "COF-POST": {
-    "NOT_APPLICABLE": 1,
-    "VERIFIED": 8784
+    "NOT_APPLICABLE": 2,
+    "VERIFIED": 10048
    },
    "COF-PRICE": {
-    "VERIFIED": 8785
+    "VERIFIED": 10050
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 8785
+    "NOT_APPLICABLE": 10050
    }
   },
-  "chain_head": "bfcf37ccef1d286214dfcb432704093460726307bdf5d93b668c6d8e0d1ff722",
+  "chain_head": "f36467cf50e14b70faf15251518f5fab523d3ff40b9e5bba332ccd3e781c70c0",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 17602,
-   "examples": []
+   "VERIFIED": 20136,
+   "examples": [],
+   "skipped_truncated_logs": 1
   },
   "results": {
-   "VERIFIED": 8785
+   "VERIFIED": 10050
   },
-  "swaps": 8785
+  "swaps": 10050
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 51
+ }
 }

@@ -7,9 +7,9 @@ reproduced by CI from the committed evidence. This is not a security audit.
 ## Summary
 
 - Range-manager transitions checked: **6** — (6 verified)
-- Swaps re-computed (price, fees, surge fee, post-state): **25696** — (4 insufficient, 25692 verified)
-- Pool vault balance = LP reserves + protocol fees: **62620 of 62620** checks
-- Admin and protocol actions (COFFER-ADM-01): **169** — (1 insufficient, 155 recorded, 13 verified); debug or withdrawal calls: **0**
+- Swaps re-computed (price, fees, surge fee, post-state): **45457** — (36 insufficient, 45421 verified)
+- Pool vault balance = LP reserves + protocol fees: **102036 of 102036** checks
+- Admin and protocol actions (COFFER-ADM-01): **258** — (1 insufficient, 238 recorded, 19 verified); debug or withdrawal calls: **0**
 
 `INSUFFICIENT` means the ledger did not contain enough data to decide (for example Solana
 truncated a transaction's logs, or a pool was created by an earlier program version whose
@@ -21,59 +21,68 @@ are listed with their signer, not judged.
 | Pool | Transactions | Evidence | Range-manager updates | Swaps | Reserve checks | Replayed state = chain |
 |---|---|---|---|---|---|---|
 | `27cJQ5gV…` | 22 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `2LCwQQg4…` | 527 | pool creation | 0  | 342 (342 verified) | 693/693 | VERIFIED |
-| `2Qi9g1DU…` | 6 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `2VNiuLws…` | 13 | pool creation | 0  | 2 (2 verified) | 6/6 | INSUFFICIENT |
+| `2LCwQQg4…` | 1295 | pool creation | 0  | 975 (3 insufficient, 972 verified) | 1936/1936 | VERIFIED |
+| `2Qi9g1DU…` | 9 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `2VNiuLws…` | 16 | pool creation | 0  | 2 (2 verified) | 6/6 | INSUFFICIENT |
 | `3UPmQEeb…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `3YixTPPZ…` | 4235 | since 2026-09-11 | 0  | 1467 (1467 verified) | 13986/13986 | NOT_APPLICABLE |
-| `3fZjF8by…` | 505 | pool creation | 0  | 198 (1 insufficient, 197 verified) | 396/396 | INSUFFICIENT |
+| `3YixTPPZ…` | 4498 | since 2026-09-11 | 0  | 1726 (1726 verified) | 14508/14508 | NOT_APPLICABLE |
+| `3fZjF8by…` | 508 | pool creation | 0  | 198 (1 insufficient, 197 verified) | 396/396 | INSUFFICIENT |
 | `3za6eYME…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `4nKuFAyL…` | 8 | pool creation | 0  | 0  | 0/0 | VERIFIED |
-| `5dDezuao…` | 1099 | since 2026-09-11 | 0  | 1097 (1097 verified) | 2196/2196 | NOT_APPLICABLE |
-| `6CovdqUp…` | 29 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `6NjpZAqu…` | 2248 | since 2026-09-11 | 0  | 2235 (2235 verified) | 4504/4504 | NOT_APPLICABLE |
-| `6Q4KAcSn…` | 6 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `7G6gstbh…` | 6 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `7nXr8T7i…` | 2300 | pool creation | 0  | 2022 (2022 verified) | 4045/4045 | VERIFIED |
-| `7ruxf5AP…` | 5 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `8Ep1KN9h…` | 88 | pool creation | 0  | 18 (18 verified) | 48/48 | INSUFFICIENT |
+| `5dDezuao…` | 5999 | since 2026-09-11 | 0  | 5784 (5784 verified) | 11562/11562 | NOT_APPLICABLE |
+| `6CovdqUp…` | 32 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `6NjpZAqu…` | 5697 | since 2026-09-11 | 0  | 5539 (5539 verified) | 11121/11121 | NOT_APPLICABLE |
+| `6Q4KAcSn…` | 9 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `7G6gstbh…` | 9 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `7nXr8T7i…` | 3691 | pool creation | 0  | 3281 (6 insufficient, 3275 verified) | 6534/6534 | VERIFIED |
+| `7ruxf5AP…` | 8 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `8Ep1KN9h…` | 195 | pool creation | 0  | 121 (121 verified) | 254/254 | INSUFFICIENT |
 | `8Q5oT7Vy…` | 2 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `9S9NyQNF…` | 2 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `9V9MkHqG…` | 5 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `9V9MkHqG…` | 8 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `9hLjD15X…` | 3 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `9y2s8cQz…` | 5 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `AL4yxA4o…` | 8804 | since 2026-09-11 | 0  | 8785 (8785 verified) | 17602/17602 | NOT_APPLICABLE |
+| `9y2s8cQz…` | 8 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `AL4yxA4o…` | 10127 | since 2026-09-11 | 0  | 10050 (10050 verified) | 20136/20136 | NOT_APPLICABLE |
 | `Aumt75ms…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `BN4wpuvb…` | 19 | pool creation | 0  | 5 (1 insufficient, 4 verified) | 8/8 | INSUFFICIENT |
-| `CME49e5C…` | 14 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `CSgrEBxs…` | 6478 | since 2026-09-11 | 0  | 6481 (6481 verified) | 12973/12973 | NOT_APPLICABLE |
-| `CzPEgwuu…` | 1392 | pool creation | 0  | 834 (834 verified) | 1674/1674 | VERIFIED |
-| `EFfVk5qc…` | 1266 | since 2026-09-11 | 0  | 1258 (1258 verified) | 2536/2536 | NOT_APPLICABLE |
-| `EjKEqyGR…` | 5 | pool creation | 0  | 0  | 0/0 | VERIFIED |
-| `Eyf6zRCB…` | 10 | pool creation | 0  | 0  | 12/12 | VERIFIED |
+| `BN4wpuvb…` | 24 | pool creation | 0  | 5 (1 insufficient, 4 verified) | 10/10 | INSUFFICIENT |
+| `CME49e5C…` | 18 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `CSgrEBxs…` | 9723 | since 2026-09-11 | 0  | 9610 (11 insufficient, 9599 verified) | 19193/19193 | NOT_APPLICABLE |
+| `CzPEgwuu…` | 2278 | pool creation | 0  | 1509 (12 insufficient, 1497 verified) | 2988/2988 | VERIFIED |
+| `EFfVk5qc…` | 5008 | since 2026-09-11 | 0  | 4817 (4817 verified) | 9652/9652 | NOT_APPLICABLE |
+| `EjKEqyGR…` | 8 | pool creation | 0  | 0  | 0/0 | VERIFIED |
+| `Eyf6zRCB…` | 754 | pool creation | 0  | 732 (732 verified) | 1482/1482 | INSUFFICIENT |
 | `FU1xB3Jh…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `GBazZL6a…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `GC8YU7MH…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `GFuscUcu…` | 2 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `GZMLo9ok…` | 7 | pool creation | 0  | 0  | 6/6 | VERIFIED |
-| `GkMm2ZdB…` | 503 | pool creation | 0  | 198 (1 insufficient, 197 verified) | 396/396 | INSUFFICIENT |
+| `GZMLo9ok…` | 11 | pool creation | 0  | 0  | 6/6 | VERIFIED |
+| `GkMm2ZdB…` | 506 | pool creation | 0  | 198 (1 insufficient, 197 verified) | 396/396 | INSUFFICIENT |
 | `GwHfBi4p…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `H8z4woAK…` | 6 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `HGbQ74sg…` | 17 | pool creation | 0  | 5 (5 verified) | 20/20 | VERIFIED |
-| `HtScETzS…` | 175 | pool creation | 3 (3 verified) | 106 (106 verified) | 232/232 | VERIFIED |
+| `H8z4woAK…` | 9 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
+| `HGbQ74sg…` | 164 | pool creation | 0  | 150 (150 verified) | 315/315 | VERIFIED |
+| `HtScETzS…` | 186 | pool creation | 3 (3 verified) | 114 (114 verified) | 248/248 | VERIFIED |
 | `HtTzPP37…` | 2 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
-| `HwDbGNHp…` | 801 | pool creation | 3 (3 verified) | 643 (1 insufficient, 642 verified) | 1287/1287 | VERIFIED |
+| `HwDbGNHp…` | 809 | pool creation | 3 (3 verified) | 646 (1 insufficient, 645 verified) | 1293/1293 | VERIFIED |
 | `RFahD5yT…` | 2 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `gnRPt34V…` | 1 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 | `ips2kS7G…` | 7 | pool creation | 0  | 0  | 0/0 | INSUFFICIENT |
 
 ## Public metrics (C-02)
 
-- **TVL** at slot 455812630 (2026-10-11T22:17:02Z): **$114,947** in LP reserves ($115,851 including protocol fees owed). Token amounts from the chain; prices from https://lite-api.jup.ag/price/v3. Tokens without a price are listed in `results/metrics/tvl.json` and not counted.
-- **Swap volume** 2026-09-11 – 2026-10-11 (30 days): **$3,643,191** over 20,841 swaps; $3,466,596 of it priced exactly by a USDC/USDT leg, the rest at a current price snapshot. Swap fees paid: $924. Transactions missing from the evidence: 0.
+- **TVL** at slot 475157239 (2026-11-29T00:34:51Z): **$59,742** in LP reserves ($60,529 including protocol fees owed). Token amounts from the chain; prices from https://lite-api.jup.ag/price/v3. Tokens without a price are listed in `results/metrics/tvl.json` and not counted.
+- **Swap volume** 2026-10-28 – 2026-11-27 (30 days): **$126,372** over 18,752 swaps; $114,312 of it priced exactly by a USDC/USDT leg, the rest at a current price snapshot. Swap fees paid: $443. Transactions missing from the evidence: 0.
+- RWA index program (`6DhW1Ek5…`, separate from the main program): TVL **$1.10** at slot 475157260; swap volume in the same 30 days **$20,293** over 864 swaps.
+
+## Program upgrade v6.1 (26 November 2026)
+
+- From 26 November 2026, 22:42 UTC, the main program was upgraded in place to v6.1. 27 pools were migrated to the 2304-byte layout (`migrate_pool_layout_v61`) and the virtual balances of 2 of them were rescaled (`rescale_virtual_balances`, through the protocol authority). In each rescale every new virtual balance equals the old one times one multiplier, so their ratios are unchanged. These actions are listed as `RECORDED` protocol actions.
+- Since the upgrade, balances are followed from the V2 events (`SwapV2`, `LiquidityAddedV2`, `LiquidityRemovedV2`, `VirtualBalancesRescaled`), decoded with IDL `coffer_pool` from `@coffer_so/sdk` 2.0.0 (MIT, vendored in `coffer_verify/idl/`). Every item that decoded with IDL 0.5.1 still decodes with it.
+- Continuity: in every V2 event the balances before the action equal the replayed balances (0 differences).
+- Not yet covered: the price and fee formula of v6.1 swaps. 754 swaps after the upgrade are followed in state but not re-computed; they are not counted in the swap results above.
+- Balances unknown at the end of the evidence because Solana truncated the log of a transaction that changed them: `5dDezuao…`, `Eyf6zRCB…`. The comparison with the chain is then `INSUFFICIENT`, never a conflict.
 
 ## Notes
 
-- Sell-off window: 565 swaps sold a token with a sell-off cap; the window accounting and the surge fee matched the chain in all of them. The surge fee was non-zero in 0 of these swaps — the surge curve itself has therefore not yet been exercised by a real non-zero case.
-- Volume concentration: 94 % of the 30-day volume came from one pool (`AL4yxA4o…`). Volume is reported as recorded on chain; this report does not judge who traded or why.
+- Sell-off window: 796 swaps sold a token with a sell-off cap; the window accounting and the surge fee matched the chain in all of them. The surge fee was non-zero in 0 of these swaps — the surge curve itself has therefore not yet been exercised by a real non-zero case.
+- Volume concentration: 56 % of the 30-day volume came from one pool (`AL4yxA4o…`). Volume is reported as recorded on chain; this report does not judge who traded or why.
 - Range-manager checks cover the evidence windows only; earlier updates (before 2026-09-11) of pools whose evidence starts later are not covered.
