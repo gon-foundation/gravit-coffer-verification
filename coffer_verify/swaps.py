@@ -24,7 +24,7 @@ import copy
 from typing import Any, Dict, List, Optional
 
 from . import math as M
-from .chain import DEC, decode_events, decode_instructions
+from .chain import DEC, decode_events, decode_instructions, decode_pool
 
 SELLOFF_KEYS = ("max_selloff_pct", "max_selloff_period_length", "variable_fee_threshold_pct",
                 "variable_fee_slope_low_pct", "variable_fee_slope_mid_pct", "variable_fee_slope_high_pct",
@@ -118,7 +118,7 @@ def _cmp(name: str, expected: Dict[str, Any], observed: Dict[str, Any]) -> Dict[
 
 
 def verify_swaps(pool: str, txs: List[Dict[str, Any]], account_b64: str) -> Dict[str, Any]:
-    acc, _ = DEC.struct("CubicPool", base64.b64decode(account_b64), 8)
+    acc = decode_pool(base64.b64decode(account_b64))
     timeline = param_timeline(pool, txs, acc)
     state: Optional[Dict[str, List[int]]] = None  # vb, actual, fees
     window: List[Optional[Dict[str, int]]] = [None] * acc["token_count"]

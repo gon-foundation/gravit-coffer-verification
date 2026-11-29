@@ -1,0 +1,19 @@
+{
+ "fetched_at": "2026-11-29T00:34:55Z",
+ "pools": {
+  "2LPi3r6gWjZr4N13186X63RnGVryR9TpSymQhn24Vebo": 0.0,
+  "2cXU1M9X6Wmg8wMY6g5SGvEtDYu7wcRypXEvem9kFhEL": 0.16,
+  "4KPH6NjaQqVdpNvGoka69Lo6WsuNwQq6BWJVwU4NhZh2": 0.0,
+  "4nKuFAyLARPCmSNZzdU3K9X4tfy3XvaZbQ4iqzKSx4Ta": 0.0,
+  "8tuEYn9nAc7ZdqAd6X18mWbUxFQPzVxXaDTVDnAaxE7q": 0.05,
+  "Eyf6zRCBt98kEYoRUr1ZhgkHA1FjEkDC2ot4ySnvWMKq": 0.66,
+  "FJ3J74e8Mz1MaqP8fp2dutd4sC5xAnwpJWTPuZDVD53E": 0.0,
+  "HGbQ74sgfvyhyEBgPwtKBge2HFcnZbHXTCSA2QdBTHA3": 0.24
+ },
+ "price_source": "https://lite-api.jup.ag/price/v3",
+ "program": "6DhW1Ek5WLJSnFSpBBGYeVRbRiWtCXHbqyGJ6LcVZgH9",
+ "slot": 475157260,
+ "tvl_usd_including_protocol_fees": 14.22,
+ "tvl_usd_lp_reserves": 1.1,
+ "unpriced_tokens_raw_amounts": {}
+}

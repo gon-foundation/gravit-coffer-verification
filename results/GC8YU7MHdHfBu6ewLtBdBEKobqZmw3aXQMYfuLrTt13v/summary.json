@@ -10,6 +10,7 @@
   },
   "chain_head": "0554275c4bcdb1cf4367cf31d17a634d93db7f930173073dd6f01add022ba649"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/GC8YU7MHdHfBu6ewLtBdBEKobqZmw3aXQMYfuLrTt13v/transactions.jsonl.gz",
@@ -42,5 +43,9 @@
  "rejected_by_program": [],
  "results": {},
  "swap_verification": null,
- "undecodable_items": 2
+ "undecodable_items": 2,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }

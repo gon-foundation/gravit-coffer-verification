@@ -1,6 +1,6 @@
 {
  "admin_actions": {
-  "actions": 4,
+  "actions": 7,
   "admin_now": "FUREz59r5rsNRc1e4n8AHbjby6SkgrmMkTWpRw7RwSSv",
   "alerts": 0,
   "by_obligation": {
@@ -8,18 +8,19 @@
     "RECORDED": 1
    },
    "COF-ADM-PROTO": {
-    "RECORDED": 3
+    "RECORDED": 6
    }
   },
-  "chain_head": "0b597505ca70d11b68dbc565b9e132465d536302d2ed1c022aa76ee18ae83560"
+  "chain_head": "8cb6395131d3168ac4bcc0deee3cc7a1fb120ecf373e90f0a217024535ce60b9"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/6CovdqUpRWh4yKbuRuTSuTws97ZwKcLfE223rJsmQkVG/transactions.jsonl.gz",
   "first_slot": 441078893,
   "from": "pool creation",
-  "last_slot": 461661364,
-  "transactions": 29
+  "last_slot": 474320532,
+  "transactions": 32
  },
  "final_state": {
   "actual_balances": null,
@@ -44,7 +45,7 @@
    "weights"
   ],
   "result": "INSUFFICIENT",
-  "snapshot_slot": 461806044
+  "snapshot_slot": 474672749
  },
  "pool": "6CovdqUpRWh4yKbuRuTSuTws97ZwKcLfE223rJsmQkVG",
  "range_manager_updates": 0,
@@ -61,5 +62,9 @@
   "results": {},
   "swaps": 0
  },
- "undecodable_items": 6
+ "undecodable_items": 6,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }

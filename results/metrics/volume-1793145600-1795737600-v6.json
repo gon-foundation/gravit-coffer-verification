@@ -1,0 +1,21 @@
+{
+ "fees_usd": 253.25,
+ "of_which_priced_by_stablecoin_leg": 0.0,
+ "pools": {
+  "2cXU1M9X6Wmg8wMY6g5SGvEtDYu7wcRypXEvem9kFhEL": 129.8,
+  "Eyf6zRCBt98kEYoRUr1ZhgkHA1FjEkDC2ot4ySnvWMKq": 19390.52,
+  "HGbQ74sgfvyhyEBgPwtKBge2HFcnZbHXTCSA2QdBTHA3": 772.6
+ },
+ "price_source_for_other_swaps": "https://lite-api.jup.ag/price/v3 (snapshot at computation time)",
+ "program": "6DhW1Ek5WLJSnFSpBBGYeVRbRiWtCXHbqyGJ6LcVZgH9",
+ "swaps": 864,
+ "swaps_v61": 0,
+ "transactions_in_plan": 796,
+ "transactions_missing": 0,
+ "unpriced_swaps": 0,
+ "volume_usd": 20292.93,
+ "window": {
+  "end": 1795737600,
+  "start": 1793145600
+ }
+}

@@ -1,30 +1,26 @@
 {
  "admin_actions": {
-  "actions": 3,
+  "actions": 6,
   "admin_now": null,
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-PROTO": {
-    "RECORDED": 3
+    "RECORDED": 6
    }
   },
-  "chain_head": "f6a862f034cf40d955d56ac961aba5ebfba24e4e129703d6b1ab14de73c695d7"
+  "chain_head": "e5a7c5bc2853446bac9f1033bcfd38d1cd3691ef37948c657933e13e657523ff"
  },
+ "balances_unknown_after_truncated_log": "55yqvSgbq36dnuvEphkihrKvu9YWGQ2R716NNYpVCAPh9cDh4VoicExWTkc5MR197JitPNm9FrqBaLWXuQATjjCC",
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/5dDezuaofYZUBdab8gSWY3ys86VbMrTxsRuf3ayqe8GJ/transactions.jsonl.gz",
   "first_slot": 446347595,
   "from": 1789164000,
-  "last_slot": 461804998,
-  "transactions": 1099
+  "last_slot": 475042555,
+  "transactions": 5999
  },
  "final_state": {
-  "actual_balances": [
-   8372114950,
-   12274874516730347,
-   1562210367,
-   1663141515
-  ],
+  "actual_balances": null,
   "config": {
    "max_leverage_bps": 0,
    "max_vb_change_pct": 2000,
@@ -35,12 +31,7 @@
   "enabled": true,
   "last_update": 0,
   "range_manager": "PooLJDchELHNn4McyqX1vqKyrsTVRugi8DihbSLfsEW",
-  "virtual_balances": [
-   37694948417,
-   44639301839060916,
-   3788317873,
-   3801256736
-  ],
+  "virtual_balances": null,
   "weights": [
    2500,
    2500,
@@ -59,29 +50,34 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 1097
+    "VERIFIED": 5784
    },
    "COF-POST": {
-    "NOT_APPLICABLE": 1,
-    "VERIFIED": 1096
+    "NOT_APPLICABLE": 5,
+    "VERIFIED": 5779
    },
    "COF-PRICE": {
-    "VERIFIED": 1097
+    "VERIFIED": 5784
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 1097
+    "NOT_APPLICABLE": 5784
    }
   },
-  "chain_head": "4c4813fc834d4be0c615a14c341e1f608d4494e34cd960e299588119898928cd",
+  "chain_head": "19b1e270fee6355b678d52d629f2a314eae667306740daef7f9c30beeaca3a20",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 2196,
-   "examples": []
+   "VERIFIED": 11562,
+   "examples": [],
+   "skipped_truncated_logs": 5
   },
   "results": {
-   "VERIFIED": 1097
+   "VERIFIED": 5784
   },
-  "swaps": 1097
+  "swaps": 5784
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 208
+ }
 }

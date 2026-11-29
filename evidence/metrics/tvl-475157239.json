@@ -1,0 +1,1194 @@
+{
+ "decimals": {
+  "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo": 6,
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": 6,
+  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": 8,
+  "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 6,
+  "4rmrhL8SNnMuozfRKGBc8cvTuxhrneMHGgnZjGwVpump": 6,
+  "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": 9,
+  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 6,
+  "6qw1tF2oo2whbWPqQkcoivtrNRCDQh4zwPkQREVApump": 6,
+  "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs": 8,
+  "9BKaipW4cxvmHEJB5dajoyXow6hCjfZhrerN9QrbmhjK": 6,
+  "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe": 6,
+  "B1k3cNssZFVBwCVxD3wAWZ5pwfTv18Y4eySSjvaXpump": 6,
+  "BEFq9MLAGsbGrD2Q9ANK2WKS1reeVTMCY1rskcYf9prS": 6,
+  "BWGJ5knC8CMLpgTdpCDBGQY9x67EMYRtVbYumyRypump": 6,
+  "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": 8,
+  "CudkswqouJYVBDCsw9bVHWmxZBNNT3EM9ozWX69Upump": 6,
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": 5,
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 6,
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": 6,
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 6,
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 6,
+  "FTzjhXwvznhcykx6BwQbpYP8FUSoC6gF7D2nmr2BY2U4": 8,
+  "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": 9,
+  "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": 6,
+  "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": 6,
+  "QMemov5tqvCgUt6qXX2Unfb6NrrLzLyZpTWeUdTpJ95": 9,
+  "So11111111111111111111111111111111111111112": 9,
+  "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": 8,
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": 8,
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": 8,
+  "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": 8,
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": 8,
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": 8,
+  "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": 8,
+  "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij": 8,
+  "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": 9,
+  "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": 9,
+  "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v": 9,
+  "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": 9,
+  "zBTCug3er3tLyffELcvDNrKkCymbPWysGcWihESYfLg": 8
+ },
+ "fetched_at": "2026-11-29T00:34:51Z",
+ "pools": {
+  "2LCwQQg4gYAunZuA6ajUBFyR4jeFkqgzi3T1ffZziJEe": [
+   {
+    "actual": 1357878600,
+    "fees": 1568395,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 255,
+    "fees": 266,
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+   },
+   {
+    "actual": 5097314,
+    "fees": 3897,
+    "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs"
+   }
+  ],
+  "2Qi9g1DUQn9259TQhbiCiCwcbwQanUw3XYx63L2nc2KU": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "2VNiuLwseg6uxX42kW7bfFvaopM4kYRmwve5k5XLVaVZ": [
+   {
+    "actual": 163929,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 151787,
+    "fees": 1610011,
+    "mint": "FTzjhXwvznhcykx6BwQbpYP8FUSoC6gF7D2nmr2BY2U4"
+   }
+  ],
+  "3YixTPPZGCrFKXH6qVWsAADcFwfhp8GLL9ZRv4MJyscc": [
+   {
+    "actual": 3203453,
+    "fees": 3066,
+    "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+   },
+   {
+    "actual": 113,
+    "fees": 38,
+    "mint": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn"
+   },
+   {
+    "actual": 456,
+    "fees": 347,
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+   },
+   {
+    "actual": 131,
+    "fees": 9251,
+    "mint": "zBTCug3er3tLyffELcvDNrKkCymbPWysGcWihESYfLg"
+   }
+  ],
+  "3fZjF8byNruewcc37a1By1XKZggKAVDebzKqJTgu9Ezz": [
+   {
+    "actual": 607,
+    "fees": 20707165,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 1309,
+    "fees": 3892764,
+    "mint": "BEFq9MLAGsbGrD2Q9ANK2WKS1reeVTMCY1rskcYf9prS"
+   }
+  ],
+  "51wBgQnydFCcy5yhkCSD4DJgKu3VogE141FbgvJPLkGZ": [
+   {
+    "actual": 2345514471,
+    "fees": 267120,
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+   },
+   {
+    "actual": 1041368709,
+    "fees": 109752,
+    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN"
+   },
+   {
+    "actual": 374085861,
+    "fees": 0,
+    "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu"
+   },
+   {
+    "actual": 431338164,
+    "fees": 15054,
+    "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX"
+   },
+   {
+    "actual": 343747501,
+    "fees": 0,
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+   },
+   {
+    "actual": 800347465,
+    "fees": 0,
+    "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg"
+   }
+  ],
+  "5dDezuaofYZUBdab8gSWY3ys86VbMrTxsRuf3ayqe8GJ": [
+   {
+    "actual": 16955322738,
+    "fees": 193930474,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 17570721927826583,
+    "fees": 27572266961836,
+    "mint": "QMemov5tqvCgUt6qXX2Unfb6NrrLzLyZpTWeUdTpJ95"
+   },
+   {
+    "actual": 1033341400,
+    "fees": 15680291,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 1122339752,
+    "fees": 6447821,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   }
+  ],
+  "6CovdqUpRWh4yKbuRuTSuTws97ZwKcLfE223rJsmQkVG": [
+   {
+    "actual": 144,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 391,
+    "fees": 3821,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   }
+  ],
+  "6NjpZAqu5BHnNf9xMKgesVS6WBGE4ZLT8DvrdsGCjLg5": [
+   {
+    "actual": 83054322264,
+    "fees": 2147203881,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 4198677345,
+    "fees": 192552658,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 11243157,
+    "fees": 47143,
+    "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+   }
+  ],
+  "6Q4KAcSnAKUFHR1XYHzTCEeh1wJ8Lbqw3e9qG6nSsbWa": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "7FRTNEP2dMfydtsQ6ptvpCBgVuodpg39XEjpoW4dwDaH": [
+   {
+    "actual": 6388659585,
+    "fees": 0,
+    "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo"
+   },
+   {
+    "actual": 638538683,
+    "fees": 0,
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+   },
+   {
+    "actual": 6391677,
+    "fees": 0,
+    "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv"
+   }
+  ],
+  "7G6gstbhc9vAdmsrAuw3ngvKGdtx7qsKVqfC6NXnmKr6": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+   }
+  ],
+  "7nXr8T7iDXwi2bB1LzH3uEZheDth5LQYC4DvefkPJkHy": [
+   {
+    "actual": 0,
+    "fees": 2164366,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 3811104437,
+    "fees": 15351918,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 825828927,
+    "fees": 11329318,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   }
+  ],
+  "7ruxf5APcBGW6CqcJS88oSHaMgnGrtH9ZN6zpwQmAZsA": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "8Ep1KN9hbRvLd6eyywqS84SZ33Zqs29ec8mSTCNMAN2e": [
+   {
+    "actual": 343888,
+    "fees": 289,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 10500502,
+    "fees": 2234,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 344867,
+    "fees": 177,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   }
+  ],
+  "9V9MkHqG1oiCho4WCoPvXmtZbsMHWd37Cy58zfchopFk": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "9y2s8cQzXnpZ9JUPYPNZeN2fQWMSXMUt8AMni6afUKNP": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "AL4yxA4o28c3dPwDSQm7VN1fxNeVfim13qzKkJfs4cKe": [
+   {
+    "actual": 3918408492,
+    "fees": 78250301,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 5724125609,
+    "fees": 78350590,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   }
+  ],
+  "BN4wpuvb4TyNbNigMW9cWYYrBfCH2NcquGp4AKxe8Lxm": [
+   {
+    "actual": 6670658,
+    "fees": 1195711,
+    "mint": "FTzjhXwvznhcykx6BwQbpYP8FUSoC6gF7D2nmr2BY2U4"
+   },
+   {
+    "actual": 1945369,
+    "fees": 1450175,
+    "mint": "So11111111111111111111111111111111111111112"
+   }
+  ],
+  "CME49e5CUXSZ6ct78JZfjf5V2h672cJ1QLLuTAfMuLdc": [
+   {
+    "actual": 1,
+    "fees": 200,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 2295,
+    "fees": 0,
+    "mint": "B1k3cNssZFVBwCVxD3wAWZ5pwfTv18Y4eySSjvaXpump"
+   },
+   {
+    "actual": 2054,
+    "fees": 0,
+    "mint": "6qw1tF2oo2whbWPqQkcoivtrNRCDQh4zwPkQREVApump"
+   },
+   {
+    "actual": 2365,
+    "fees": 0,
+    "mint": "4rmrhL8SNnMuozfRKGBc8cvTuxhrneMHGgnZjGwVpump"
+   },
+   {
+    "actual": 2365,
+    "fees": 5990000,
+    "mint": "9BKaipW4cxvmHEJB5dajoyXow6hCjfZhrerN9QrbmhjK"
+   },
+   {
+    "actual": 2365,
+    "fees": 0,
+    "mint": "CudkswqouJYVBDCsw9bVHWmxZBNNT3EM9ozWX69Upump"
+   },
+   {
+    "actual": 2620,
+    "fees": 0,
+    "mint": "BWGJ5knC8CMLpgTdpCDBGQY9x67EMYRtVbYumyRypump"
+   }
+  ],
+  "CSgrEBxsghBsY1oXycBEhZVTd5PEbZuWFDZHHrtFF7yb": [
+   {
+    "actual": 157693401,
+    "fees": 28148742,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 7725267237,
+    "fees": 225519550,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 303444813,
+    "fees": 33551965,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 1782161477623,
+    "fees": 21444211737,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 8370384,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 558241945,
+    "fees": 5578440,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 17630788874887,
+    "fees": 186017672613,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 2024133883,
+    "fees": 44223022,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 74394984387,
+    "fees": 1680561168,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "CzPEgwuuaKm1oinoTLrvwLMHwsnEh4gNv27zKm7NXVem": [
+   {
+    "actual": 0,
+    "fees": 817638,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 1242692675,
+    "fees": 8057128,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 13279372680137,
+    "fees": 56266091387,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   }
+  ],
+  "EFfVk5qcKBKEQXeWwWjVsnit3YqLNXNENUDW5Fxdfyjy": [
+   {
+    "actual": 27853711728,
+    "fees": 436734675,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 10509477503,
+    "fees": 143858348,
+    "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+   },
+   {
+    "actual": 1244933169,
+    "fees": 43642277,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 1238024068,
+    "fees": 24468381,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   }
+  ],
+  "EjKEqyGRYrQXLEKRPffqVZ16UcpoYQsyAGadmELXWsXw": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   }
+  ],
+  "GZMLo9okbgYNPtxRznzNEYLuUVyD7YEHX15Ck5A4NSfv": [
+   {
+    "actual": 1,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 1,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 75,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   }
+  ],
+  "GkMm2ZdBKcimHaJvjH5Tf9ATVnCdAgJBHQd4NUJRPLXY": [
+   {
+    "actual": 6,
+    "fees": 27854,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 9,
+    "fees": 14289,
+    "mint": "BEFq9MLAGsbGrD2Q9ANK2WKS1reeVTMCY1rskcYf9prS"
+   }
+  ],
+  "H8z4woAKoFEhJfdbiXzGsv8MMoohevdsBYfJQhyvUKm1": [
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+   },
+   {
+    "actual": 0,
+    "fees": 0,
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+   }
+  ],
+  "HtScETzS8TaKD745GP9ARAGTDryXvSzPB2H1KdBNAkQd": [
+   {
+    "actual": 374,
+    "fees": 68246,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 0,
+    "fees": 49576,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+   },
+   {
+    "actual": 745925,
+    "fees": 254967,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 469118,
+    "fees": 304212,
+    "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+   },
+   {
+    "actual": 515905,
+    "fees": 246454,
+    "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So"
+   },
+   {
+    "actual": 683091,
+    "fees": 236204,
+    "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v"
+   },
+   {
+    "actual": 4,
+    "fees": 0,
+    "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+   },
+   {
+    "actual": 1,
+    "fees": 0,
+    "mint": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn"
+   },
+   {
+    "actual": 6,
+    "fees": 0,
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+   },
+   {
+    "actual": 3,
+    "fees": 0,
+    "mint": "zBTCug3er3tLyffELcvDNrKkCymbPWysGcWihESYfLg"
+   }
+  ],
+  "HwDbGNHpBRGaESDFKXYTKWrP1Yq7p9mGPgSsk61xW2jX": [
+   {
+    "actual": 0,
+    "fees": 1600494,
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+   },
+   {
+    "actual": 14783,
+    "fees": 6563468,
+    "mint": "So11111111111111111111111111111111111111112"
+   },
+   {
+    "actual": 1516639833,
+    "fees": 11925916,
+    "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   }
+  ],
+  "HyHLBUe7vLDZiAJiRkMTVD6gRPCBFtSFrREaAJ9kVo9c": [
+   {
+    "actual": 3459001,
+    "fees": 0,
+    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe"
+   },
+   {
+    "actual": 345830589,
+    "fees": 0,
+    "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL"
+   },
+   {
+    "actual": 3434019635,
+    "fees": 0,
+    "mint": "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo"
+   }
+  ]
+ },
+ "prices_raw": {
+  "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo": {
+   "blockId": 475156946,
+   "createdAt": "2024-06-07T17:00:42.369Z",
+   "decimals": 6,
+   "liquidity": 28328156.21179924,
+   "priceChange24h": 0.08523203037108927,
+   "usdPrice": 1.000662173448017
+  },
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": {
+   "blockId": 475157204,
+   "createdAt": "2024-11-29T23:13:41Z",
+   "decimals": 6,
+   "liquidity": 1401488.631389288,
+   "priceChange24h": -4.015180532447387,
+   "usdPrice": 0.0042867793954294965
+  },
+  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
+   "blockId": 475157231,
+   "createdAt": "2024-06-07T10:45:14.408Z",
+   "decimals": 8,
+   "liquidity": 28133042.51398166,
+   "priceChange24h": -1.4436249575782867,
+   "usdPrice": 59165.801054526746
+  },
+  "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
+   "blockId": 475156988,
+   "createdAt": "2024-06-07T10:56:42.584Z",
+   "decimals": 6,
+   "liquidity": 13799537.323688226,
+   "priceChange24h": -2.2196870677275973,
+   "usdPrice": 1.2762342753775313
+  },
+  "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": {
+   "blockId": 474966500,
+   "createdAt": "2026-11-13T19:52:52Z",
+   "decimals": 9,
+   "liquidity": 150.6577172358757,
+   "priceChange24h": 0.28228953945093,
+   "stockData": {
+    "id": "ondo",
+    "mcap": 1228127092135.1199,
+    "price": 91.406,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 92.1050884369909
+  },
+  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+   "blockId": 475157166,
+   "createdAt": "2025-01-17T14:00:59Z",
+   "decimals": 6,
+   "liquidity": 12358262.08012092,
+   "priceChange24h": -14.973067730355005,
+   "usdPrice": 0.7439234329044698
+  },
+  "6qw1tF2oo2whbWPqQkcoivtrNRCDQh4zwPkQREVApump": {
+   "createdAt": "2025-02-25T04:29:59Z",
+   "decimals": 6,
+   "launchpad": "pump.fun",
+   "liquidity": 3782.389119209033
+  },
+  "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs": {
+   "blockId": 475157209,
+   "createdAt": "2024-06-07T10:45:14.408Z",
+   "decimals": 8,
+   "liquidity": 14471190.857661035,
+   "priceChange24h": -1.3681883210658936,
+   "usdPrice": 1640.9204282192427
+  },
+  "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe": {
+   "blockId": 475157075,
+   "createdAt": "2026-11-04T22:07:49Z",
+   "decimals": 6,
+   "liquidity": 4026626.0026228325,
+   "priceChange24h": 0.5630966507594791,
+   "stockData": {
+    "id": "backpack",
+    "mcap": 1228127092135.1199,
+    "price": 91.406,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 91.55697294551524
+  },
+  "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": {
+   "blockId": 475155364,
+   "createdAt": "2025-05-12T14:01:34Z",
+   "decimals": 8,
+   "liquidity": 188023.59293581196,
+   "priceChange24h": -1.3245942734091798,
+   "usdPrice": 59142.67942944117
+  },
+  "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+   "blockId": 475157242,
+   "createdAt": "2024-06-07T10:26:40.709Z",
+   "decimals": 5,
+   "liquidity": 5534474.729970314,
+   "priceChange24h": -5.1489313931210585,
+   "usdPrice": 2.066579541626711e-06
+  },
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
+   "blockId": 475156849,
+   "createdAt": "2025-05-10T14:20:53Z",
+   "decimals": 6,
+   "launchpad": "letsbonk.fun",
+   "liquidity": 1408454.3334762945,
+   "priceChange24h": -5.197005039090147,
+   "usdPrice": 0.0691645241387617
+  },
+  "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+   "blockId": 475157225,
+   "createdAt": "2024-06-07T10:51:21.979Z",
+   "decimals": 6,
+   "liquidity": 4119418.118277653,
+   "priceChange24h": -4.37051247421711,
+   "usdPrice": 0.1362985432420531
+  },
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+   "blockId": 475157236,
+   "createdAt": "2024-06-05T08:55:25.527Z",
+   "decimals": 6,
+   "liquidity": 344015721.6043466,
+   "priceChange24h": -0.001073258189247594,
+   "usdPrice": 0.9997663922151497
+  },
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+   "blockId": 475157249,
+   "createdAt": "2024-06-07T12:00:18.76Z",
+   "decimals": 6,
+   "liquidity": 27908280.548327874,
+   "priceChange24h": 0.01471409426949858,
+   "usdPrice": 0.9990215641853668
+  },
+  "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn": {
+   "blockId": 475157125,
+   "createdAt": "2024-06-07T10:51:21.979Z",
+   "decimals": 9,
+   "liquidity": 706645467.4606267,
+   "priceChange24h": -2.192502704241078,
+   "usdPrice": 92.10906036382531
+  },
+  "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+   "blockId": 475157204,
+   "createdAt": "2024-06-07T10:56:42.584Z",
+   "decimals": 6,
+   "liquidity": 4363772.105587525,
+   "priceChange24h": -4.415709639453377,
+   "usdPrice": 0.23795183585864457
+  },
+  "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
+   "blockId": 475157015,
+   "createdAt": "2026-06-18T07:12:28Z",
+   "decimals": 6,
+   "liquidity": 1121759.640843642,
+   "priceChange24h": -0.8678883132602386,
+   "stockData": {
+    "id": "backpack",
+    "mcap": 3633882030000,
+    "price": 149.81,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 147.4853187144768
+  },
+  "QMemov5tqvCgUt6qXX2Unfb6NrrLzLyZpTWeUdTpJ95": {
+   "blockId": 474976012,
+   "createdAt": "2026-06-28T08:39:55Z",
+   "decimals": 9,
+   "liquidity": 3353.376961800273,
+   "priceChange24h": -0.7334287085406076,
+   "usdPrice": 6.504990717800694e-05
+  },
+  "So11111111111111111111111111111111111111112": {
+   "blockId": 475157246,
+   "createdAt": "2024-06-05T08:55:25.527Z",
+   "decimals": 9,
+   "liquidity": 756622240.013534,
+   "priceChange24h": -2.041689106845057,
+   "usdPrice": 70.24212145603137
+  },
+  "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": {
+   "blockId": 475155724,
+   "createdAt": "2025-06-11T09:30:38Z",
+   "decimals": 8,
+   "liquidity": 296904.0863254437,
+   "priceChange24h": -0.15908323148025688,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 2747834706320.72,
+    "price": 255.163,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 253.70033155340317
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "blockId": 475157018,
+   "createdAt": "2025-06-11T09:36:43Z",
+   "decimals": 8,
+   "liquidity": 439466.13618303306,
+   "priceChange24h": -0.22770652394442917,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 160402.26949482,
+    "multiplier": 1.001926722393864,
+    "newMultiplier": 1.0023772500603487,
+    "newMultiplierEffectiveAt": "2026-09-04T00:30:00Z",
+    "totalSupplyPrescaled": 160402.26949482,
+    "usdPricePrescaled": 275.355738387147
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 3380358239999.9995,
+    "price": 275.94,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 274.70270137372836
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "blockId": 475157168,
+   "createdAt": "2025-06-11T09:41:10Z",
+   "decimals": 8,
+   "liquidity": 1884096.0965794679,
+   "priceChange24h": 0.004152123765903997,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1581103178400,
+    "price": 398.787,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 398.3947218135597
+  },
+  "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": {
+   "blockId": 475154010,
+   "createdAt": "2026-11-02T19:45:42Z",
+   "decimals": 8,
+   "liquidity": 138532.20824600107,
+   "priceChange24h": 0.5882109239634778,
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1228127092135.1199,
+    "price": 91.406,
+    "updatedAt": "2026-11-29T00:34:23.427Z"
+   },
+   "usdPrice": 91.57724111194199
+  },
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
+   "blockId": 475157176,
+   "createdAt": "2025-06-11T09:38:40Z",
+   "decimals": 8,
+   "liquidity": 649874.9750198032,
+   "priceChange24h": -0.2656386469266992,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 72376.12571131,
+    "multiplier": 1.002298265651938,
+    "newMultiplier": 1.0028515433272898,
+    "newMultiplierEffectiveAt": "2026-09-19T00:30:00Z",
+    "totalSupplyPrescaled": 72376.12571131,
+    "usdPricePrescaled": 627.1356448824979
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 1607773498486.8801,
+    "price": 629.124,
+    "updatedAt": "2026-11-29T00:34:23.431Z"
+   },
+   "usdPrice": 625.3524253467958
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "blockId": 475157205,
+   "createdAt": "2025-06-11T09:39:59Z",
+   "decimals": 8,
+   "liquidity": 2669276.3214580836,
+   "priceChange24h": -0.7616449746946877,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 528926.82160631,
+    "multiplier": 1.0009180758490996,
+    "newMultiplier": 1.001701196801074,
+    "newMultiplierEffectiveAt": "2026-09-10T00:30:00Z",
+    "totalSupplyPrescaled": 528926.82160631,
+    "usdPricePrescaled": 147.81449411096156
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 3633882030000,
+    "price": 149.81,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 147.56345962549125
+  },
+  "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": {
+   "blockId": 475155371,
+   "createdAt": "2025-06-11T09:39:32Z",
+   "decimals": 8,
+   "liquidity": 622165.5813365636,
+   "priceChange24h": -0.3355368906425937,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 104968.38982005,
+    "multiplier": 1.0059033904787456,
+    "newMultiplier": 1.0072609810787718,
+    "newMultiplierEffectiveAt": "2026-11-19T01:30:00Z",
+    "totalSupplyPrescaled": 104968.38982005,
+    "usdPricePrescaled": 497.03652674427155
+   },
+   "stockData": {
+    "id": "xstocks",
+    "mcap": 3659999984953.2,
+    "price": 495.775,
+    "updatedAt": "2026-11-29T00:34:23.426Z"
+   },
+   "usdPrice": 493.45356971134504
+  },
+  "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij": {
+   "blockId": 475157210,
+   "createdAt": "2024-10-08T16:54:05Z",
+   "decimals": 8,
+   "liquidity": 17993647.971468564,
+   "priceChange24h": -1.3093675738544486,
+   "usdPrice": 59194.34694725163
+  },
+  "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
+   "blockId": 474996499,
+   "createdAt": "2025-12-31T17:30:27Z",
+   "decimals": 9,
+   "liquidity": 2442.4164467759547,
+   "priceChange24h": -0.6225512941259087,
+   "scaledUiConfig": {
+    "circSupplyPrescaled": 5540.213058912,
+    "multiplier": 1.0017152487959897,
+    "newMultiplier": 1.0017152487959897,
+    "newMultiplierEffectiveAt": "2026-09-10T00:04:05Z",
+    "totalSupplyPrescaled": 5540.213058912,
+    "usdPricePrescaled": 148.4750712033101
+   },
+   "stockData": {
+    "id": "ondo",
+    "mcap": 3633882030000,
+    "price": 149.81,
+    "updatedAt": "2026-11-29T00:34:23.43Z"
+   },
+   "usdPrice": 148.22083559351773
+  },
+  "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": {
+   "blockId": 475156927,
+   "createdAt": "2024-06-07T10:15:02.516Z",
+   "decimals": 9,
+   "liquidity": 282687.57483136724,
+   "priceChange24h": -6.766981553504051,
+   "usdPrice": 0.22324881368224725
+  },
+  "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v": {
+   "blockId": 475156345,
+   "createdAt": "2024-06-07T10:30:07.011Z",
+   "decimals": 9,
+   "liquidity": 369630746.45927954,
+   "priceChange24h": -2.1851544886929357,
+   "usdPrice": 85.68384226195407
+  },
+  "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So": {
+   "blockId": 475157017,
+   "createdAt": "2024-06-07T10:30:07.011Z",
+   "decimals": 9,
+   "liquidity": 155289118.31212723,
+   "priceChange24h": -2.0444339981159807,
+   "usdPrice": 99.73067519805768
+  },
+  "zBTCug3er3tLyffELcvDNrKkCymbPWysGcWihESYfLg": {
+   "blockId": 475149691,
+   "createdAt": "2024-12-04T17:36:14Z",
+   "decimals": 8,
+   "liquidity": 46130.38996667969,
+   "priceChange24h": -0.9374106941177571,
+   "usdPrice": 59218.98505868056
+  }
+ },
+ "slot": 475157239
+}

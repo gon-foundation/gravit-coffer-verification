@@ -1,6 +1,6 @@
 {
  "admin_actions": {
-  "actions": 9,
+  "actions": 12,
   "admin_now": "F7JVJjeHwYndurrd5DBZoaUvqpsDCJnP1yVWMuFjxkoY",
   "alerts": 0,
   "by_obligation": {
@@ -9,27 +9,28 @@
     "VERIFIED": 1
    },
    "COF-ADM-PROTO": {
-    "RECORDED": 6
+    "RECORDED": 9
    },
    "COF-ADM-XFER": {
     "VERIFIED": 1
    }
   },
-  "chain_head": "ac083c6bb3eb2f368ff9a37b50c8c269529c5e51f01db4fac6e5629f828978ca"
+  "chain_head": "e460fb26d8eb780481273a6d9c851e9c4a1b2229e3d0a0b25232fffbdf9b2956"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/8Ep1KN9hbRvLd6eyywqS84SZ33Zqs29ec8mSTCNMAN2e/transactions.jsonl.gz",
   "first_slot": 436787936,
   "from": "pool creation",
-  "last_slot": 461665166,
-  "transactions": 88
+  "last_slot": 474483591,
+  "transactions": 195
  },
  "final_state": {
   "actual_balances": [
-   760014,
-   468991,
-   811440
+   360437,
+   9729748,
+   383651
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -42,9 +43,9 @@
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
   "virtual_balances": [
-   2201033,
-   40497321,
-   2252459
+   1801456,
+   49758078,
+   1824670
   ],
   "weights": null
  },
@@ -54,7 +55,7 @@
    "weights"
   ],
   "result": "INSUFFICIENT",
-  "snapshot_slot": 461816742
+  "snapshot_slot": 474721372
  },
  "pool": "8Ep1KN9hbRvLd6eyywqS84SZ33Zqs29ec8mSTCNMAN2e",
  "range_manager_updates": 0,
@@ -63,29 +64,33 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 18
+    "VERIFIED": 121
    },
    "COF-POST": {
     "NOT_APPLICABLE": 1,
-    "VERIFIED": 17
+    "VERIFIED": 120
    },
    "COF-PRICE": {
-    "VERIFIED": 18
+    "VERIFIED": 121
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 18
+    "NOT_APPLICABLE": 121
    }
   },
-  "chain_head": "a836ce8a91a173f1d747c86c4fc8f9795e2d51dc7bbd9928327dfba3ee8d972d",
+  "chain_head": "c6ab1078801898a46235b527c84779d0bb49c140b5b45bebd6999a24ff0f0cf7",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 48,
+   "VERIFIED": 254,
    "examples": []
   },
   "results": {
-   "VERIFIED": 18
+   "VERIFIED": 121
   },
-  "swaps": 18
+  "swaps": 121
  },
- "undecodable_items": 227
+ "undecodable_items": 227,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 1
+ }
 }

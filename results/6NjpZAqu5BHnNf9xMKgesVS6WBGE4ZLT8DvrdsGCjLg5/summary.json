@@ -1,28 +1,29 @@
 {
  "admin_actions": {
-  "actions": 3,
+  "actions": 6,
   "admin_now": null,
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-PROTO": {
-    "RECORDED": 3
+    "RECORDED": 6
    }
   },
-  "chain_head": "125710590f7021bf39efe7d1a0c3c0bb846c7e51c0ed80022da5f165a410a088"
+  "chain_head": "60bf6a2c522b4e841b0fee112f20816d9b8d31b421b7ff11e4e6a945e2633586"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/6NjpZAqu5BHnNf9xMKgesVS6WBGE4ZLT8DvrdsGCjLg5/transactions.jsonl.gz",
   "first_slot": 446647673,
   "from": 1789164000,
-  "last_slot": 461799709,
-  "transactions": 2248
+  "last_slot": 474619187,
+  "transactions": 5697
  },
  "final_state": {
   "actual_balances": [
-   75278093300,
-   11556184146,
-   12875230
+   81317846617,
+   4321285748,
+   11243157
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -35,9 +36,9 @@
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
   "virtual_balances": [
-   284485737850,
-   28753890070,
-   35876397
+   227729362189,
+   16356898479,
+   27340258
   ],
   "weights": [
    3333,
@@ -56,30 +57,34 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 2235
+    "VERIFIED": 5539
    },
    "COF-POST": {
     "NOT_APPLICABLE": 4,
-    "VERIFIED": 2231
+    "VERIFIED": 5535
    },
    "COF-PRICE": {
-    "VERIFIED": 2235
+    "VERIFIED": 5539
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 2235
+    "NOT_APPLICABLE": 5539
    }
   },
-  "chain_head": "3a7c8f15e751a8f056d46ce09fea29dc302bbf3e267261611bc6b2a8e057f75e",
+  "chain_head": "4fbe0113046ca6c18c01ba9d3ec8d36a404851628b3654505818b850c74c8c1c",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 4504,
+   "VERIFIED": 11121,
    "examples": [],
    "skipped_truncated_logs": 4
   },
   "results": {
-   "VERIFIED": 2235
+   "VERIFIED": 5539
   },
-  "swaps": 2235
+  "swaps": 5539
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 139
+ }
 }

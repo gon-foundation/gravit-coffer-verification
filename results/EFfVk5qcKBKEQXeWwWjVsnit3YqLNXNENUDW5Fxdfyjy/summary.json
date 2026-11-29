@@ -1,29 +1,30 @@
 {
  "admin_actions": {
-  "actions": 3,
+  "actions": 6,
   "admin_now": null,
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-PROTO": {
-    "RECORDED": 3
+    "RECORDED": 6
    }
   },
-  "chain_head": "4dd2939f25f781e381f7a6f9c4569da0f1e1f3c17cd2201765f1f8bbcce7e395"
+  "chain_head": "4fac57030e054de6dc6aed439c14d3e7e5cdf08e7a3cc9195cf7bf6903ef5480"
  },
+ "balances_unknown_after_truncated_log": null,
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/EFfVk5qcKBKEQXeWwWjVsnit3YqLNXNENUDW5Fxdfyjy/transactions.jsonl.gz",
   "first_slot": 446647677,
   "from": 1789164000,
-  "last_slot": 461799686,
-  "transactions": 1266
+  "last_slot": 475042552,
+  "transactions": 5008
  },
  "final_state": {
   "actual_balances": [
-   16023515073,
-   1693506157,
-   2179183345,
-   2182720831
+   27853711728,
+   10509477503,
+   1244933169,
+   1238024068
   ],
   "config": {
    "max_leverage_bps": 0,
@@ -36,10 +37,10 @@
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
   "virtual_balances": [
-   58445665966,
-   44726808650,
-   5910219979,
-   5923255772
+   70197206633,
+   53462990856,
+   4969051994,
+   4971623588
   ],
   "weights": [
    2500,
@@ -59,29 +60,34 @@
  "swap_verification": {
   "by_obligation": {
    "COF-FEE": {
-    "VERIFIED": 1258
+    "VERIFIED": 4817
    },
    "COF-POST": {
-    "NOT_APPLICABLE": 1,
-    "VERIFIED": 1257
+    "NOT_APPLICABLE": 4,
+    "VERIFIED": 4813
    },
    "COF-PRICE": {
-    "VERIFIED": 1258
+    "VERIFIED": 4817
    },
    "COF-SURGE": {
-    "NOT_APPLICABLE": 1258
+    "NOT_APPLICABLE": 4817
    }
   },
-  "chain_head": "0afd5e8e049ff5343f1b7895fce372ddbc8fa2859d13de2021bdcbd69cfa072b",
+  "chain_head": "98ee462a8ca9ca8f7ef89b9ba05a5f6afce973208efde452fc6ff18575bbc3cd",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 2536,
-   "examples": []
+   "VERIFIED": 9652,
+   "examples": [],
+   "skipped_truncated_logs": 3
   },
   "results": {
-   "VERIFIED": 1258
+   "VERIFIED": 4817
   },
-  "swaps": 1258
+  "swaps": 4817
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 179
+ }
 }

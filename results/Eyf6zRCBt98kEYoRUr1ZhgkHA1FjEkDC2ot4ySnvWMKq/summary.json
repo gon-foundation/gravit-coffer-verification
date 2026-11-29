@@ -1,39 +1,33 @@
 {
  "admin_actions": {
-  "actions": 7,
-  "admin_now": "4vPXU53SbsgsDjcpS4T2UQvsZShZcEEMTSvjxoTHUKRn",
+  "actions": 10,
+  "admin_now": "F7JVJjeHwYndurrd5DBZoaUvqpsDCJnP1yVWMuFjxkoY",
   "alerts": 0,
   "by_obligation": {
    "COF-ADM-AUTH": {
     "RECORDED": 1,
-    "VERIFIED": 3
+    "VERIFIED": 5
    },
    "COF-ADM-PROTO": {
     "RECORDED": 2
    },
    "COF-ADM-XFER": {
-    "VERIFIED": 1
+    "VERIFIED": 2
    }
   },
-  "chain_head": "9bd4435df6a25b7a7ead4d198a091005fb6c0f24a668ea4a21a0485ca08db75c"
+  "chain_head": "16af6bf1811d4a76dcf94e7c71798c6c628945892b9a483540b47b8364c99753"
  },
+ "balances_unknown_after_truncated_log": "2a8cVJcYawxhcJVPvfT68y6Ts8HvjiqcuvEri2DBMS9hgNaAWjE2ghAtCSeMdMnfyNgRKyz1o2GonggCtuKKYH1N",
  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
  "evidence": {
   "file": "evidence/Eyf6zRCBt98kEYoRUr1ZhgkHA1FjEkDC2ot4ySnvWMKq/transactions.jsonl.gz",
   "first_slot": 458922933,
   "from": "pool creation",
-  "last_slot": 461712812,
-  "transactions": 10
+  "last_slot": 474565299,
+  "transactions": 754
  },
  "final_state": {
-  "actual_balances": [
-   557762268,
-   351314142,
-   172450085,
-   225710355,
-   329337743,
-   461611191
-  ],
+  "actual_balances": null,
   "config": {
    "max_leverage_bps": 0,
    "max_vb_change_pct": 0,
@@ -44,14 +38,7 @@
   "enabled": false,
   "last_update": 0,
   "range_manager": "11111111111111111111111111111111",
-  "virtual_balances": [
-   1673286804,
-   1053942426,
-   517350255,
-   677131065,
-   988013229,
-   1384833573
-  ],
+  "virtual_balances": null,
   "weights": [
    1667,
    1667,
@@ -63,23 +50,47 @@
  },
  "final_state_matches_chain": {
   "differences": {},
-  "result": "VERIFIED",
-  "snapshot_slot": 461789451
+  "not_reconstructed": [
+   "actual_balances",
+   "virtual_balances"
+  ],
+  "result": "INSUFFICIENT",
+  "snapshot_slot": 475034871
  },
  "pool": "Eyf6zRCBt98kEYoRUr1ZhgkHA1FjEkDC2ot4ySnvWMKq",
  "range_manager_updates": 0,
  "rejected_by_program": [],
  "results": {},
  "swap_verification": {
-  "by_obligation": {},
-  "chain_head": "0000000000000000000000000000000000000000000000000000000000000000",
+  "by_obligation": {
+   "COF-FEE": {
+    "VERIFIED": 732
+   },
+   "COF-POST": {
+    "VERIFIED": 732
+   },
+   "COF-PRICE": {
+    "VERIFIED": 732
+   },
+   "COF-SURGE": {
+    "NOT_APPLICABLE": 732
+   }
+  },
+  "chain_head": "51ffab245c7ae2f2b64b0b0eae1dd9322494183df830aa14f6e7d89971ef8a50",
   "reserve_checks": {
    "INVALID": 0,
-   "VERIFIED": 12,
-   "examples": []
+   "VERIFIED": 1482,
+   "examples": [],
+   "skipped_truncated_logs": 1
   },
-  "results": {},
-  "swaps": 0
+  "results": {
+   "VERIFIED": 732
+  },
+  "swaps": 732
  },
- "undecodable_items": 0
+ "undecodable_items": 0,
+ "v61": {
+  "continuity_gaps": 0,
+  "swaps_not_recomputed": 0
+ }
 }
